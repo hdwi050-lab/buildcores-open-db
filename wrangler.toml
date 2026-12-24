@@ -4,3 +4,6 @@ pages_build_output_dir = "."
 
 [vars]
 SITE_NAME = "BuildCores Open DB"
+
+[assets]
+directory = "."
