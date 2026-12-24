@@ -1,0 +1,22 @@
+{
+  "opendb_id": "cafd9e2b-18cd-42cb-9335-c7643fa6abc4",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Ducky Secret RGB Wired Optical Mouse",
+    "manufacturer": "Ducky"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DMSE15O-OPARA51",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "opendb_id": "6bdb7afb-f5f2-4fb1-bcbf-e65c937b9e6f",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Adesso IMOUSE G25 Wireless Laser Mouse",
+    "manufacturer": "ADESSO"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-06T03:26:46.121Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0783750004916",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "IMOUSE G25",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "IMOUSE_G25",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "803982839275",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "365-0087"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "1JF-000B-00003"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "1JF-000B-00003"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "IM1RG0113"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "26840314"
+      }
+    ]
+  }
+}

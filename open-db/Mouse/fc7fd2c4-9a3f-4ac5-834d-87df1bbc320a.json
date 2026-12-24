@@ -1,0 +1,21 @@
+{
+  "opendb_id": "fc7fd2c4-9a3f-4ac5-834d-87df1bbc320a",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Cobra Mazer Wired Optical Mouse",
+    "manufacturer": "Cobra"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "EMS642BKAA-IU",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

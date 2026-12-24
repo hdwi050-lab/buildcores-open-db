@@ -1,0 +1,41 @@
+{
+  "opendb_id": "39498a31-48a4-4465-aacd-73db09d9e284",
+  "metadata": {
+    "name": "Dell XPS 14 2026 OLED Touchscreen Laptop LDA14260-9489BLK-PUS",
+    "manufacturer": "Dell",
+    "releaseYear": 2026
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884116652489",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "6668631",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "LDA14260-9489BLK-PUS",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116652489",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6668631"
+      }
+    ]
+  }
+}

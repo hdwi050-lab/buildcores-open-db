@@ -1,0 +1,25 @@
+{
+  "opendb_id": "f745e5c9-c60e-48a9-b7dd-0f43e60dbb52",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Koss MIRAGE PINK In-Ear Headphones",
+    "manufacturer": "Koss"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MIRAGE PINK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

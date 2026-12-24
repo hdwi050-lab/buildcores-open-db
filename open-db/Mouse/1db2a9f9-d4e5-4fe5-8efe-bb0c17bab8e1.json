@@ -1,0 +1,21 @@
+{
+  "opendb_id": "1db2a9f9-d4e5-4fe5-8efe-bb0c17bab8e1",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Targus AMU36USZ Wired Optical Mouse",
+    "manufacturer": "Targus"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AMU36USZ",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

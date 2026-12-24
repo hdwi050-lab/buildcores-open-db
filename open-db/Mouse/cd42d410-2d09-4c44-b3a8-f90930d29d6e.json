@@ -1,0 +1,21 @@
+{
+  "opendb_id": "cd42d410-2d09-4c44-b3a8-f90930d29d6e",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Gear Head OM4750W Wireless Optical Mouse",
+    "manufacturer": "Gear Head"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "OM4750W",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

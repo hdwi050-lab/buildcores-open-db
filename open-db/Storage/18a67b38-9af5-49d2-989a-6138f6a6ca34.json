@@ -1,0 +1,27 @@
+{
+  "opendb_id": "18a67b38-9af5-49d2-989a-6138f6a6ca34",
+  "capacity": 750,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Crucial MX300 750GB 2.5\" SSD SATA",
+    "manufacturer": "Crucial",
+    "series": "MX300",
+    "variant": "750GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CT750MX300SSD1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

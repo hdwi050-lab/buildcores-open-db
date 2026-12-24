@@ -1,0 +1,33 @@
+{
+  "opendb_id": "38437f52-3b76-44f8-a788-56535d4c511a",
+  "metadata": {
+    "name": "IKEA LÄKTARE Conference chair 19 5/8 \\",
+    "manufacturer": "IKEA",
+    "variant": "19 5/8 \\"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/laektare-conference-chair-light-beige-white-s19503275/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "s19503275",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "s19503275"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "s19503275"
+      }
+    ]
+  }
+}

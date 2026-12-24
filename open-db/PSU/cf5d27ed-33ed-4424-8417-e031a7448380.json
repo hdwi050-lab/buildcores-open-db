@@ -1,0 +1,38 @@
+{
+  "opendb_id": "cf5d27ed-33ed-4424-8417-e031a7448380",
+  "wattage": 400,
+  "form_factor": "SFX",
+  "efficiency_rating": "80+ Bronze",
+  "modular": "Non-Modular",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 100,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 1,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 1,
+    "sata": 3,
+    "molex_4_pin": 3,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "FSP Group FSP400-60GHS(85)-R SFX 400W Non-Modular 80+ Bronze Certified",
+    "manufacturer": "FSP Group",
+    "series": "FSP400-60GHS(85)-R",
+    "variant": "400W Bronze"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "FSP400-60GHS(85)-R",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

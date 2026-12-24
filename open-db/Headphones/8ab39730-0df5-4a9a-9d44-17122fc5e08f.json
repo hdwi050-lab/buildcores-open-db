@@ -1,0 +1,24 @@
+{
+  "opendb_id": "8ab39730-0df5-4a9a-9d44-17122fc5e08f",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Koss QZ5 Closed-Back Headphones Black / Silver",
+    "manufacturer": "Koss"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "QZ5",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "4420b2e3-c0c0-48f2-90b8-e92a500533f6",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": [],
+  "quantity": 2,
+  "min_airflow": 52.1,
+  "max_airflow": null,
+  "min_noise_level": 23.9,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "White",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": 1.37,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Anidees AI-FAN 140mm Clear White LED 2-Pack",
+    "manufacturer": "Anidees",
+    "series": "AI-FAN",
+    "variant": "140mm Clear"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "opendb_id": "d7e1658d-0593-4ac1-a507-90c0c67f43e4",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "SHARKOON SHARK Force Wired Optical Mouse",
+    "manufacturer": "SHARKOON"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "000SKSFW",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "4044951013982",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

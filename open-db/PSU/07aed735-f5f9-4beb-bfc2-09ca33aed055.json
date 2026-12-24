@@ -1,0 +1,48 @@
+{
+  "opendb_id": "07aed735-f5f9-4beb-bfc2-09ca33aed055",
+  "wattage": 550,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Semi-Modular",
+  "color": [],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 0,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 0,
+    "sata": 5,
+    "molex_4_pin": 0,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Corsair TX550M Gold 550W 80+ Gold Certified Semi-Modular",
+    "manufacturer": "Corsair",
+    "series": "TX550M",
+    "variant": "550W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CP-9020133-EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "CP-9020133-NA",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "CP-9020133-UK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

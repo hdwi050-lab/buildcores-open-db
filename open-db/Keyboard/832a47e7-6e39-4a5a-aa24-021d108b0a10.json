@@ -1,0 +1,22 @@
+{
+  "opendb_id": "832a47e7-6e39-4a5a-aa24-021d108b0a10",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Gigabyte GK-K8100 Wired Gaming Keyboard",
+    "manufacturer": "Gigabyte"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GK-K8100",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

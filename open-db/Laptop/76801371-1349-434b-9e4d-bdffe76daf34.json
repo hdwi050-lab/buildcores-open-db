@@ -1,0 +1,46 @@
+{
+  "opendb_id": "76801371-1349-434b-9e4d-bdffe76daf34",
+  "metadata": {
+    "name": "HP OmniBook 5 16-inch OLED Touch Laptop 16-fb0135dx",
+    "manufacturer": "HP",
+    "releaseYear": 2025
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199251661372",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "16-fb0135dx",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "6640893",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "BV9U6UA#ABA",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199251661372",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6640893"
+      }
+    ]
+  }
+}

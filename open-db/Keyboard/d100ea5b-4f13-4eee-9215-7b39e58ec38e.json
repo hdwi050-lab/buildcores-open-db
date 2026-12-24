@@ -1,0 +1,28 @@
+{
+  "opendb_id": "d100ea5b-4f13-4eee-9215-7b39e58ec38e",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "SteelSeries 6Gv2 Wired Standard Mechanical Keyboard (Cherry MX Black)",
+    "manufacturer": "SteelSeries"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-27T03:05:00.154Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "64225",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "9417660"
+      }
+    ]
+  }
+}

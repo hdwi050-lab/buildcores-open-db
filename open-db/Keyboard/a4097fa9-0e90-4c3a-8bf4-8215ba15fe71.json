@@ -1,0 +1,22 @@
+{
+  "opendb_id": "a4097fa9-0e90-4c3a-8bf4-8215ba15fe71",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "MCHOSE Ace 60 RGB TTC Uranus Magnetic Wired Gaming Keyboard",
+    "manufacturer": "MCHOSE"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "Ace60-6A",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

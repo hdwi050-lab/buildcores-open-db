@@ -1,0 +1,21 @@
+{
+  "opendb_id": "9a405aa6-7a71-4f53-86c9-aeb4f70ab51e",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Lenovo 57Y6596 Wired Optical Black / Red Mouse",
+    "manufacturer": "Lenovo"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "57Y6596",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

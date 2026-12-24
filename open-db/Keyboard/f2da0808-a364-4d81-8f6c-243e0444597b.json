@@ -1,0 +1,22 @@
+{
+  "opendb_id": "f2da0808-a364-4d81-8f6c-243e0444597b",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "HP FK218AT#ABA Wired Mini Keyboard With Touchpad",
+    "manufacturer": "HP"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "FK218AT#ABA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

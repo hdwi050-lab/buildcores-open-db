@@ -1,0 +1,19 @@
+{
+  "opendb_id": "82554ae7-edce-4c72-a51f-153c3d7f2279",
+  "size": 140,
+  "color": ["WHITE"],
+  "lighting": [],
+  "quantity": 1,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "ASUS 140mm OEM White Fan",
+    "manufacturer": "ASUS"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

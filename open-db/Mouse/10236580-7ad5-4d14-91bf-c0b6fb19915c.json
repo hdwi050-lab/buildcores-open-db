@@ -1,0 +1,17 @@
+{
+  "opendb_id": "10236580-7ad5-4d14-91bf-c0b6fb19915c",
+  "connectivity": ["Wired"],
+  "lighting": [],
+  "metadata": {
+    "name": "Bloody W60 Pro",
+    "manufacturer": "Bloody",
+    "series": "W60",
+    "variant": "Pro"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

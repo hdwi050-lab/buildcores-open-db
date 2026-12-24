@@ -1,0 +1,21 @@
+{
+  "opendb_id": "f299edd6-caf1-4019-bf86-429d6f91c187",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Kensington SureTrack Wireless Optical Mouse",
+    "manufacturer": "Kensington"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "72437",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

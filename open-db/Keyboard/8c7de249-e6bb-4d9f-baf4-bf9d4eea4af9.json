@@ -1,0 +1,27 @@
+{
+  "opendb_id": "8c7de249-e6bb-4d9f-baf4-bf9d4eea4af9",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Cooler Master Storm Trigger Wired Gaming Keyboard",
+    "manufacturer": "Cooler Master"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SGK-6000-GKCC1-FR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SGK-6000-GKCC1-US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

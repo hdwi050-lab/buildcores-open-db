@@ -1,0 +1,22 @@
+{
+  "opendb_id": "b9b7626e-5b05-4543-8b3e-daed1043c5b5",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Tracer GAMEZONE SNIPER AVAGO Wired Laser Gaming Mouse",
+    "manufacturer": "Tracer"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TRAMYS42418",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

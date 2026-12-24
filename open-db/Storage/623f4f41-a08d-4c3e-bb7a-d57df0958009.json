@@ -1,0 +1,27 @@
+{
+  "opendb_id": "623f4f41-a08d-4c3e-bb7a-d57df0958009",
+  "capacity": 500,
+  "storage_type": "HDD",
+  "form_factor": "3.5\"",
+  "interface": "SATA 3.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Western Digital WD1001FALS 500GB HDD 3.5\" 7200RPM SATA",
+    "manufacturer": "Western Digital",
+    "series": "WD1001FALS",
+    "variant": "500GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "WD5001AALS",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "opendb_id": "3a36bdff-8f41-4872-8173-9a7b702dd5a2",
+  "connectivity": ["Wired"],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Atompalm Hydrogen",
+    "manufacturer": "Atompalm",
+    "series": "Hydrogen"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "opendb_id": "61659795-99f4-40d0-ac5a-5876807e5e60",
+  "metadata": {
+    "name": "IKEA STYRSPEL Gaming chair 27 1/8 \\",
+    "manufacturer": "IKEA",
+    "variant": "27 1/8 \\"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/styrspel-gaming-chair-purple-black-60522030/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "60522030",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "60522030"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "60522030"
+      }
+    ]
+  }
+}

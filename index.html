@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildCores Open DB — PC Parts Database API</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0f1115;
+    color: #e4e4e7;
+    min-height: 100vh;
+  }
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+  header { text-align: center; margin-bottom: 50px; }
+  .logo { font-size: 48px; margin-bottom: 16px; }
+  h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px;
+       background: linear-gradient(135deg, #ff6b9d, #c44dff);
+       -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .subtitle { color: #9ca3af; font-size: 18px; margin-bottom: 24px; }
+  .badges { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .badge { padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 500;
+           background: rgba(196, 77, 255, 0.15); color: #c44dff; border: 1px solid rgba(196, 77, 255, 0.3); }
+  .badge.green { background: rgba(34, 197, 94, 0.15); color: #22c55e; border-color: rgba(34, 197, 94, 0.3); }
+  .badge.blue { background: rgba(59, 130, 246, 0.15); color: #3b82f6; border-color: rgba(59, 130, 246, 0.3); }
+
+  .search-box { margin-bottom: 40px; }
+  .search-box input {
+    width: 100%; padding: 16px 24px; font-size: 16px;
+    background: #1a1d24; border: 2px solid #2a2f3a; border-radius: 12px;
+    color: #e4e4e7; outline: none; transition: border-color 0.2s;
+  }
+  .search-box input:focus { border-color: #c44dff; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+           gap: 16px; margin-bottom: 40px; }
+  .stat-card { background: #1a1d24; border-radius: 12px; padding: 24px;
+               border: 1px solid #2a2f3a; text-align: center; }
+  .stat-number { font-size: 32px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .stat-label { font-size: 14px; color: #9ca3af; }
+
+  h2 { font-size: 24px; margin-bottom: 20px; color: #fff; }
+  .categories { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                gap: 16px; }
+  .category-card {
+    background: #1a1d24; border: 1px solid #2a2f3a; border-radius: 12px;
+    padding: 20px; cursor: pointer; transition: all 0.2s;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .category-card:hover { border-color: #c44dff; transform: translateY(-2px);
+                         box-shadow: 0 8px 24px rgba(196, 77, 255, 0.15); }
+  .category-icon { font-size: 32px; }
+  .category-info { flex: 1; }
+  .category-name { font-weight: 600; font-size: 16px; color: #fff; margin-bottom: 4px; }
+  .category-count { font-size: 13px; color: #9ca3af; }
+
+  .api-section { margin-top: 60px; padding: 30px; background: #1a1d24;
+                 border-radius: 16px; border: 1px solid #2a2f3a; }
+  .api-section h2 { margin-bottom: 16px; }
+  .endpoint { background: #0f1115; border-radius: 8px; padding: 16px;
+              margin-bottom: 12px; font-family: 'Courier New', monospace; font-size: 14px; }
+  .method { display: inline-block; padding: 4px 10px; border-radius: 4px;
+            font-weight: 700; font-size: 12px; margin-right: 12px; }
+  .method.get { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+  .endpoint-path { color: #c44dff; }
+
+  footer { text-align: center; margin-top: 60px; padding: 30px 0;
+           color: #6b7280; font-size: 14px; border-top: 1px solid #2a2f3a; }
+  footer a { color: #c44dff; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🖥️</div>
+    <h1>BuildCores Open DB</h1>
+    <p class="subtitle">Open-source PC components database — 31 categories, thousands of parts</p>
+    <div class="badges">
+      <span class="badge green">CORS Enabled</span>
+      <span class="badge blue">JSON API</span>
+      <span class="badge">Cloudflare Pages</span>
+    </div>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="🔍 Search categories..." oninput="filterCategories()">
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-number" id="totalCats">—</div>
+      <div class="stat-label">Categories</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" id="totalParts">—</div>
+      <div class="stat-label">Total Parts</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">JSON</div>
+      <div class="stat-label">Format</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">REST</div>
+      <div class="stat-label">API Style</div>
+    </div>
+  </div>
+
+  <h2>📦 Categories</h2>
+  <div class="categories" id="categoriesGrid">
+    Loading...
+  </div>
+
+  <div class="api-section">
+    <h2>🔌 API Endpoints</h2>
+    <div class="endpoint">
+      <span class="method get">GET</span>
+      <span class="endpoint-path">/categories.json</span>
+      — List all categories with counts
+    </div>
+    <div class="endpoint">
+      <span class="method get">GET</span>
+      <span class="endpoint-path">/open-db/{category}/</span>
+      — List parts in a category
+    </div>
+    <div class="endpoint">
+      <span class="method get">GET</span>
+      <span class="endpoint-path">/open-db/{category}/{id}.json</span>
+      — Get specific part details
+    </div>
+    <p style="margin-top:16px; color:#9ca3af; font-size:14px;">
+      All endpoints support CORS. Data is cached with long max-age for performance.
+    </p>
+  </div>
+
+  <footer>
+    <p>Data from <a href="https://github.com/buildcores/buildcores-open-db" target="_blank">BuildCores Open DB</a> • Deployed on Cloudflare Pages</p>
+  </footer>
+</div>
+
+<script>
+const icons = {
+  'CPU': '🧠', 'GPU': '🎮', 'RAM': '💾', 'Motherboard': '🔌', 'PSU': '⚡',
+  'Storage': '💿', 'PCCase': '🏗️', 'CaseFan': '🌀', 'CPUCooler': '❄️',
+  'Monitor': '🖥️', 'Keyboard': '⌨️', 'Mouse': '🖱️', 'Mousepad': '📜',
+  'Headphones': '🎧', 'Microphone': '🎤', 'Speaker': '🔊', 'Webcam': '📷',
+  'Laptop': '💻', 'Accessory': '🔧', 'Chair': '🪑', 'Desk': '🪑',
+  'NetworkCard': '🌐', 'SoundCard': '🔊', 'CaptureCard': '📹',
+  'Lighting': '💡', 'ThermalCompound': '🧴', 'OS': '🪟',
+  'PrebuiltDesktop': '🖥️', 'GamingConsole': '🎮', 'VRHeadset': '🥽',
+  'Stand': '🖼️', 'WallMountable': '📺'
+};
+
+async function loadCategories() {
+  try {
+    const res = await fetch('categories.json');
+    const data = await res.json();
+    renderCategories(data.categories);
+    document.getElementById('totalCats').textContent = data.categories.length;
+    document.getElementById('totalParts').textContent = data.totalParts.toLocaleString();
+  } catch(e) {
+    document.getElementById('categoriesGrid').innerHTML = 'Failed to load categories.';
+  }
+}
+
+function renderCategories(cats) {
+  const grid = document.getElementById('categoriesGrid');
+  grid.innerHTML = cats.map(c => `
+    <a href="open-db/${c.name}/" style="text-decoration:none; color:inherit;">
+      <div class="category-card">
+        <div class="category-icon">${icons[c.name] || '📦'}</div>
+        <div class="category-info">
+          <div class="category-name">${c.name}</div>
+          <div class="category-count">${c.count.toLocaleString()} parts</div>
+        </div>
+      </div>
+    </a>
+  `).join('');
+}
+
+function filterCategories() {
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  document.querySelectorAll('.category-card').forEach(card => {
+    const name = card.querySelector('.category-name').textContent.toLowerCase();
+    card.style.display = name.includes(q) ? 'flex' : 'none';
+  });
+}
+
+loadCategories();
+</script>
+</body>
+</html>

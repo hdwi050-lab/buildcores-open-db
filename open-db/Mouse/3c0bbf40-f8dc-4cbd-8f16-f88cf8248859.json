@@ -1,0 +1,21 @@
+{
+  "opendb_id": "3c0bbf40-f8dc-4cbd-8f16-f88cf8248859",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Razer Orochi Mobile Laser Wireless Gaming Mouse",
+    "manufacturer": "Razer"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RZ01-00300300-R3M1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

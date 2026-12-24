@@ -1,0 +1,25 @@
+{
+  "opendb_id": "36c9beb1-c9df-44bc-83bb-fd03cff8f042",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "HiFiMAN Ananda Wireless Open-Back Headphones",
+    "manufacturer": "HiFiMAN"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ANANDA-BT",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

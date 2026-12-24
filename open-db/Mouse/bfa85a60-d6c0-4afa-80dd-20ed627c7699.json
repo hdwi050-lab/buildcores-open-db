@@ -1,0 +1,22 @@
+{
+  "opendb_id": "bfa85a60-d6c0-4afa-80dd-20ed627c7699",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Etekcity Scroll X1 M555 Wired Optical Mouse",
+    "manufacturer": "Etekcity"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "025706343176",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

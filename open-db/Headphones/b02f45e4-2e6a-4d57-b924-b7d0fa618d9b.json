@@ -1,0 +1,25 @@
+{
+  "opendb_id": "b02f45e4-2e6a-4d57-b924-b7d0fa618d9b",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "AKG K518LE Red Closed-Back Headphones",
+    "manufacturer": "AKG"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K518LERED",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

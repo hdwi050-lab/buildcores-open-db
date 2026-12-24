@@ -1,0 +1,21 @@
+{
+  "opendb_id": "818458d1-e94d-43db-bdda-be6d270fef44",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "HP H6E52AA#ABA Wireless Laser Mouse",
+    "manufacturer": "HP"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "H6E52AA#ABA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

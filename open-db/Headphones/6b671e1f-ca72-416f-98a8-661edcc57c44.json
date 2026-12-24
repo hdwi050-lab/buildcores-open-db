@@ -1,0 +1,24 @@
+{
+  "opendb_id": "6b671e1f-ca72-416f-98a8-661edcc57c44",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Plantronics Gamecom 307 Wired Gaming Headset",
+    "manufacturer": "Plantronics"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "85750-01-New",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

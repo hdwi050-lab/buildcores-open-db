@@ -1,0 +1,24 @@
+{
+  "opendb_id": "3db4c9df-56fd-4305-b444-200359da2b1c",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Audio-Technica ATH-CKM55BK In-Ear Closed-Back Black",
+    "manufacturer": "Audio-Technica"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ATH-CKM55BK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

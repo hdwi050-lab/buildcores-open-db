@@ -1,0 +1,30 @@
+{
+  "opendb_id": "635b2e57-46f0-414c-aa76-1386c59d44a3",
+  "size": 200,
+  "color": ["BLUE"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 125,
+  "max_airflow": null,
+  "min_noise_level": 20,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "Multicolor",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": 0.68,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Apevia CF20SL-UBL 200mm Blue UV LED 125 CFM",
+    "manufacturer": "Apevia",
+    "series": "CF20SL-UBL",
+    "variant": "200mm Blue"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

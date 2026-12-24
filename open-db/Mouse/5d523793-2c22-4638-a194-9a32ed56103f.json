@@ -1,0 +1,22 @@
+{
+  "opendb_id": "5d523793-2c22-4638-a194-9a32ed56103f",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Acer Urban Factory Crazy Optical Wired Mouse",
+    "manufacturer": "Acer"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CM06UF",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "opendb_id": "591a2b29-f24c-4514-b4a1-3dad0851d02b",
+  "wattage": 700,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Non-Modular",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 4,
+    "sata": 6,
+    "molex_4_pin": 3,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Cooler Master G700 Black ATX 700W Non-Modular 80+ Gold Certified",
+    "manufacturer": "Cooler Master",
+    "series": "G700",
+    "variant": "700W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4719512114629",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-AU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-BR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-IN",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-JP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-KR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-ST",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-TW",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-UK",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-US",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPW-7001-ACAAG-WO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09HZFCFKY"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "23889"
+      }
+    ]
+  }
+}

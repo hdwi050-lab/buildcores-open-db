@@ -1,0 +1,25 @@
+{
+  "opendb_id": "da515f79-325d-44d2-8857-97368383a8be",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Bose AE2i Closed-Back White Headphones",
+    "manufacturer": "Bose"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "345444-0030",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

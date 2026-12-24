@@ -1,0 +1,21 @@
+{
+  "opendb_id": "7bf476af-2517-40ca-8061-1baae5fddd18",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Fellowes 98904 Wireless Optical Mouse",
+    "manufacturer": "Fellowes"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "98904",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

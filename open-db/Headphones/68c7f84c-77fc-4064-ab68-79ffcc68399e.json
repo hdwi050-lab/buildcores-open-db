@@ -1,0 +1,25 @@
+{
+  "opendb_id": "68c7f84c-77fc-4064-ab68-79ffcc68399e",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Skullcandy PLYR 2 Closed-Back Gaming Headset in Black / White",
+    "manufacturer": "Skullcandy"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SMPLFY-205",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

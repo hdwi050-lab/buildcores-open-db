@@ -1,0 +1,25 @@
+{
+  "opendb_id": "31cf72d0-9a9e-4637-ba5c-59a51d4fd51a",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "SteelSeries Siberia V2 Closed Wired Gaming Headset",
+    "manufacturer": "SteelSeries"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "51101",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "opendb_id": "b154c31d-62ca-4b8a-ba70-102734e05bde",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Thermaltake SHOCK SPIN Closed Gaming Headset",
+    "manufacturer": "Thermaltake"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HT-SKS004ECBL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

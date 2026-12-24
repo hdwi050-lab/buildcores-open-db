@@ -1,0 +1,21 @@
+{
+  "opendb_id": "913ebe53-0cf6-4b1c-aab7-b61c997e3d96",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Thermaltake THERON Plus+ Wired Laser Mouse",
+    "manufacturer": "Thermaltake"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MO-TRP-WDLOBK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

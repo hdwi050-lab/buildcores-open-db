@@ -1,0 +1,63 @@
+{
+  "opendb_id": "64b9c413-19b9-487f-ab50-7f633eb142f1",
+  "wattage": 850,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Full",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 0,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 0,
+    "sata": 8,
+    "molex_4_pin": 0,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Deepcool PN850M 850W Fully Modular 80+ Gold Certified",
+    "manufacturer": "DeepCool",
+    "series": "PN850M",
+    "variant": "850W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PN850M",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PN850M-AMAZON",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN850M-FC0B-EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN850M-FC0B-UK",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN850M-FC0B-US",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN850M-FC0B-WO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

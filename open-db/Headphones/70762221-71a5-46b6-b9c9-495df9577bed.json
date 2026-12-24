@@ -1,0 +1,24 @@
+{
+  "opendb_id": "70762221-71a5-46b6-b9c9-495df9577bed",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Func HS-260 Closed-Back Headphones",
+    "manufacturer": "Func"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "FUNC-HS-260-WH",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

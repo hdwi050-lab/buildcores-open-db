@@ -1,0 +1,22 @@
+{
+  "opendb_id": "c07a0fbd-d27a-4a9b-b446-6831867fab4a",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Anker AK-98AN2000-BA Wired Optical Mouse",
+    "manufacturer": "Anker"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AK-98AN2000-BA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

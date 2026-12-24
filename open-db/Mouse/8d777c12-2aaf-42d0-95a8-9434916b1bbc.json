@@ -1,0 +1,17 @@
+{
+  "opendb_id": "8d777c12-2aaf-42d0-95a8-9434916b1bbc",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "AULA X9 Ultra",
+    "manufacturer": "AULA",
+    "series": "X9",
+    "variant": "Ultra"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

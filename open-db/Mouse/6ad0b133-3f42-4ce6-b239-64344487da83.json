@@ -1,0 +1,22 @@
+{
+  "opendb_id": "6ad0b133-3f42-4ce6-b239-64344487da83",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Logitech Performance Wireless Laser",
+    "manufacturer": "Logitech"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "910-001105",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

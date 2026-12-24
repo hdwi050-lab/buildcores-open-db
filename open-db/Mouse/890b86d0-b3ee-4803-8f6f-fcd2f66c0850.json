@@ -1,0 +1,21 @@
+{
+  "opendb_id": "890b86d0-b3ee-4803-8f6f-fcd2f66c0850",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Targus PAUM01U Optical Wired Silver Mouse",
+    "manufacturer": "Targus"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PAUM01U",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

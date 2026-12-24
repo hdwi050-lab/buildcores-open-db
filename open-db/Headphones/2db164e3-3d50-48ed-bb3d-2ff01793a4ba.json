@@ -1,0 +1,25 @@
+{
+  "opendb_id": "2db164e3-3d50-48ed-bb3d-2ff01793a4ba",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "GAMDIAS EROS Closed Headphones",
+    "manufacturer": "GAMDIAS"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GHS2200 USB",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

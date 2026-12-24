@@ -1,0 +1,21 @@
+{
+  "opendb_id": "3ebffbf2-9381-4433-93e0-a5dc000e4164",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Genius XScroll Wired Optical Mouse",
+    "manufacturer": "Genius"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "31010826101",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

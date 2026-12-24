@@ -1,0 +1,25 @@
+{
+  "opendb_id": "2538f0a9-91e7-4a0a-b436-79622f654da2",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "TAKSTAR HF580 Open-Back Headphones",
+    "manufacturer": "TAKSTAR"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HF580",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

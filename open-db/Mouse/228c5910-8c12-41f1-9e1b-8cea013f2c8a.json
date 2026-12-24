@@ -1,0 +1,21 @@
+{
+  "opendb_id": "228c5910-8c12-41f1-9e1b-8cea013f2c8a",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Lenovo 0B47167 Wireless Optical Mouse",
+    "manufacturer": "Lenovo"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "0B47167",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

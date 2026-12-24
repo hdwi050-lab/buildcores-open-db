@@ -1,0 +1,25 @@
+{
+  "opendb_id": "8b17b627-fb6e-4f8a-93a8-bd154c73b1bf",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Panasonic RP-HTF600-S Closed-Back Headphones",
+    "manufacturer": "Panasonic"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RP-HTF600-S",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

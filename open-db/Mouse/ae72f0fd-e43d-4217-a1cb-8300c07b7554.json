@@ -1,0 +1,22 @@
+{
+  "opendb_id": "ae72f0fd-e43d-4217-a1cb-8300c07b7554",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "GAMDIAS ZEUS E2 Wired Optical Gaming Mouse",
+    "manufacturer": "GAMDIAS"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ZEUS E2",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "opendb_id": "8de85833-d804-40af-bbd6-de8ef84f530a",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Gigabyte GM-M6580 Wired Laser Mouse",
+    "manufacturer": "Gigabyte"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GM-M6580",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

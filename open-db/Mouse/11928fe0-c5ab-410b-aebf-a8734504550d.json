@@ -1,0 +1,21 @@
+{
+  "opendb_id": "11928fe0-c5ab-410b-aebf-a8734504550d",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim 97564 Wireless Optical Mouse",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "97564",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

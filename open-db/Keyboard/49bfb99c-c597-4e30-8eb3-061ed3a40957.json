@@ -1,0 +1,22 @@
+{
+  "opendb_id": "49bfb99c-c597-4e30-8eb3-061ed3a40957",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Cougar 700K Wired Cherry MX Red Mechanical Gaming Keyboard",
+    "manufacturer": "Cougar"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KBC700-1IS",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

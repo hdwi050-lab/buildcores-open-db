@@ -1,0 +1,22 @@
+{
+  "opendb_id": "fdc716f6-3354-4479-a75e-4ce1dc47e85e",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "TekNmotion TM-NIBM1 Wired Optical Mouse",
+    "manufacturer": "TekNmotion"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TM-NIBM1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

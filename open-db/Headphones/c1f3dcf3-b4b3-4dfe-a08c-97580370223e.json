@@ -1,0 +1,25 @@
+{
+  "opendb_id": "c1f3dcf3-b4b3-4dfe-a08c-97580370223e",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "AKG K490 NC Closed-Back Wired Headphones",
+    "manufacturer": "AKG"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K490 NC",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

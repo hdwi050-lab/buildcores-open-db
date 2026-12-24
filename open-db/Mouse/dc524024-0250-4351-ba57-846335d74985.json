@@ -1,0 +1,22 @@
+{
+  "opendb_id": "dc524024-0250-4351-ba57-846335d74985",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Das Keyboard Division Zero M50 Wired Laser Mouse",
+    "manufacturer": "Das Keyboard"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DKDIVZM50GM",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

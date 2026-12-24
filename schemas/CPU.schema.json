@@ -1,0 +1,1546 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": ["object", "null"],
+  "title": "CPU Schema",
+  "description": "Schema for CPU components",
+  "required": ["metadata"],
+  "properties": {
+    "opendb_id": {
+      "type": ["string", "null"],
+      "description": "Unique identifier for the document (UUID v4)"
+    },
+    "ports": {
+      "description": "Documented connection inventory and whether it is complete.",
+      "type": ["object", "null"],
+      "properties": {
+        "complete": {
+          "type": ["boolean", "null"]
+        },
+        "items": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "portId": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "type": {
+                "type": ["string", "null"],
+                "enum": [
+                  "m2Storage",
+                  "sataData",
+                  "fanHeader",
+                  "power",
+                  "dimm",
+                  "directConnector",
+                  null
+                ]
+              },
+              "acceptedProfiles": {
+                "minItems": 0,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "protocol": {
+                      "type": ["string", "null"],
+                      "enum": ["nvme", "sata", null]
+                    },
+                    "key": {
+                      "type": ["string", "null"],
+                      "enum": ["B", "M", "B+M", null]
+                    },
+                    "lengthMm": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    },
+                    "electricalLanes": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 16
+                    }
+                  },
+                  "required": ["protocol", "key", "lengthMm"]
+                }
+              },
+              "profilesComplete": {
+                "type": ["boolean", "null"]
+              },
+              "disablesPortIds": {
+                "minItems": 0,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                }
+              },
+              "connectorType": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "groups": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "maximumCurrentA": {
+                "type": ["number", "null"],
+                "minimum": 0
+              },
+              "memoryType": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryFormFactor": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryBuffering": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryEccSupported": {
+                "type": ["boolean", "null"]
+              },
+              "conditionsResolved": {
+                "type": ["boolean", "null"]
+              },
+              "x4SsdSupported": {
+                "type": ["boolean", "null"]
+              },
+              "sourcePath": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "conditionalDisables": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "protocol": {
+                      "type": ["string", "null"],
+                      "enum": ["nvme", "sata", null]
+                    },
+                    "portIds": {
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      }
+                    }
+                  },
+                  "required": ["protocol", "portIds"]
+                }
+              }
+            },
+            "required": ["portId", "type", "disablesPortIds"]
+          }
+        },
+        "scopeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        },
+        "completeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        }
+      },
+      "required": ["complete", "items"]
+    },
+    "requirements": {
+      "description": "Documented installed connection requirements.",
+      "type": ["object", "null"],
+      "properties": {
+        "complete": {
+          "type": ["boolean", "null"]
+        },
+        "items": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "requirementId": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "type": {
+                "type": ["string", "null"],
+                "enum": [
+                  "m2Storage",
+                  "sataData",
+                  "fanHeader",
+                  "power",
+                  "dimm",
+                  "directConnector",
+                  null
+                ]
+              },
+              "profile": {
+                "type": ["object", "null"],
+                "properties": {
+                  "protocol": {
+                    "type": ["string", "null"],
+                    "enum": ["nvme", "sata", null]
+                  },
+                  "key": {
+                    "type": ["string", "null"],
+                    "enum": ["B", "M", "B+M", null]
+                  },
+                  "lengthMm": {
+                    "type": ["integer", "null"],
+                    "minimum": 1,
+                    "maximum": 9007199254740991
+                  },
+                  "electricalLanes": {
+                    "type": ["integer", "null"],
+                    "minimum": 1,
+                    "maximum": 16
+                  }
+                },
+                "required": ["protocol", "key", "lengthMm"]
+              },
+              "count": {
+                "type": ["integer", "null"],
+                "minimum": 1,
+                "maximum": 1024
+              },
+              "required": {
+                "type": ["boolean", "null"]
+              },
+              "connectorTypes": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "targetGroups": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "maximumCurrentA": {
+                "type": ["number", "null"],
+                "minimum": 0
+              },
+              "providerCategories": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "CPU",
+                    "Motherboard",
+                    "CPUCooler",
+                    "PCCase",
+                    "Storage",
+                    "GPU",
+                    "PSU",
+                    "RAM",
+                    "CaseFan"
+                  ]
+                }
+              },
+              "memoryType": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryFormFactor": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryBuffering": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryEcc": {
+                "type": ["boolean", "null"]
+              },
+              "conditionsResolved": {
+                "type": ["boolean", "null"]
+              },
+              "sourcePath": {
+                "type": ["string", "null"],
+                "minLength": 1
+              }
+            },
+            "required": ["requirementId", "type"]
+          }
+        },
+        "scopeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        },
+        "completeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        }
+      },
+      "required": ["complete", "items"]
+    },
+    "connectionProfiles": {
+      "description": "Connection requirements for a selected product mode.",
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "properties": {
+          "profileId": {
+            "type": ["string", "null"],
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "requirements": {
+            "type": ["object", "null"],
+            "properties": {
+              "complete": {
+                "type": ["boolean", "null"]
+              },
+              "items": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "requirementId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 200
+                    },
+                    "type": {
+                      "type": ["string", "null"],
+                      "enum": [
+                        "m2Storage",
+                        "sataData",
+                        "fanHeader",
+                        "power",
+                        "dimm",
+                        "directConnector",
+                        null
+                      ]
+                    },
+                    "profile": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "protocol": {
+                          "type": ["string", "null"],
+                          "enum": ["nvme", "sata", null]
+                        },
+                        "key": {
+                          "type": ["string", "null"],
+                          "enum": ["B", "M", "B+M", null]
+                        },
+                        "lengthMm": {
+                          "type": ["integer", "null"],
+                          "minimum": 1,
+                          "maximum": 9007199254740991
+                        },
+                        "electricalLanes": {
+                          "type": ["integer", "null"],
+                          "minimum": 1,
+                          "maximum": 16
+                        }
+                      },
+                      "required": ["protocol", "key", "lengthMm"]
+                    },
+                    "count": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 1024
+                    },
+                    "required": {
+                      "type": ["boolean", "null"]
+                    },
+                    "connectorTypes": {
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "targetGroups": {
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "maximumCurrentA": {
+                      "type": ["number", "null"],
+                      "minimum": 0
+                    },
+                    "providerCategories": {
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "CPU",
+                          "Motherboard",
+                          "CPUCooler",
+                          "PCCase",
+                          "Storage",
+                          "GPU",
+                          "PSU",
+                          "RAM",
+                          "CaseFan"
+                        ]
+                      }
+                    },
+                    "memoryType": {
+                      "type": ["string", "null"],
+                      "minLength": 1
+                    },
+                    "memoryFormFactor": {
+                      "type": ["string", "null"],
+                      "minLength": 1
+                    },
+                    "memoryBuffering": {
+                      "type": ["string", "null"],
+                      "minLength": 1
+                    },
+                    "memoryEcc": {
+                      "type": ["boolean", "null"]
+                    },
+                    "conditionsResolved": {
+                      "type": ["boolean", "null"]
+                    },
+                    "sourcePath": {
+                      "type": ["string", "null"],
+                      "minLength": 1
+                    }
+                  },
+                  "required": ["requirementId", "type"]
+                }
+              },
+              "scopeTypes": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+                }
+              },
+              "completeTypes": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+                }
+              }
+            },
+            "required": ["complete", "items"]
+          }
+        },
+        "required": ["profileId", "requirements"]
+      }
+    },
+    "estimatedPowerW": {
+      "description": "Documented estimated power demand in watts.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "electricalRouting": {
+      "description": "Electrical nodes, connector types, ratings and resource limits.",
+      "type": ["object", "null"],
+      "properties": {
+        "inputsComplete": {
+          "type": ["boolean", "null"]
+        },
+        "outputsComplete": {
+          "type": ["boolean", "null"]
+        },
+        "nodes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeId": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "kind": {
+                "type": ["string", "null"],
+                "enum": ["device", "cable", "adapter", "hub", null]
+              },
+              "installation": {
+                "type": ["string", "null"],
+                "enum": ["integral", "selectable", null]
+              },
+              "activateWhenUsed": {
+                "type": ["boolean", "null"]
+              },
+              "inputs": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "requirementId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "required": {
+                      "type": ["boolean", "null"]
+                    },
+                    "load": {
+                      "type": ["string", "null"],
+                      "enum": [
+                        "power",
+                        "ratedPower",
+                        "fanMotor",
+                        "pumpMotor",
+                        "lighting",
+                        "control",
+                        null
+                      ]
+                    },
+                    "count": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 32
+                    },
+                    "accepts": {
+                      "minItems": 1,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "connectorType": {
+                            "type": ["string", "null"],
+                            "minLength": 1,
+                            "maxLength": 160
+                          },
+                          "purpose": {
+                            "type": ["string", "null"],
+                            "minLength": 1,
+                            "maxLength": 160
+                          },
+                          "rails": {
+                            "minItems": 1,
+                            "type": ["array", "null"],
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "voltageV": {
+                                  "type": ["number", "null"],
+                                  "exclusiveMinimum": 0,
+                                  "maximum": 100
+                                },
+                                "maximumCurrentA": {
+                                  "type": ["number", "null"],
+                                  "minimum": 0,
+                                  "maximum": 1000
+                                }
+                              },
+                              "required": ["voltageV"]
+                            }
+                          },
+                          "source": {
+                            "type": ["object", "null"],
+                            "properties": {
+                              "categories": {
+                                "minItems": 1,
+                                "type": ["array", "null"],
+                                "items": {
+                                  "type": "string",
+                                  "enum": [
+                                    "Motherboard",
+                                    "GPU",
+                                    "Storage",
+                                    "PSU",
+                                    "CPUCooler",
+                                    "CaseFan",
+                                    "PCCase"
+                                  ]
+                                }
+                              },
+                              "nodeKinds": {
+                                "minItems": 1,
+                                "type": ["array", "null"],
+                                "items": {
+                                  "type": "string",
+                                  "enum": ["device", "cable", "adapter", "hub"]
+                                }
+                              },
+                              "partIds": {
+                                "minItems": 1,
+                                "type": ["array", "null"],
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 160
+                                }
+                              },
+                              "motherboardRevisions": {
+                                "minItems": 1,
+                                "type": ["array", "null"],
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 160
+                                }
+                              },
+                              "when": {
+                                "type": ["object", "null"],
+                                "properties": {
+                                  "modeId": {
+                                    "type": ["string", "null"],
+                                    "minLength": 1,
+                                    "maxLength": 160
+                                  },
+                                  "value": {
+                                    "type": ["string", "null"],
+                                    "minLength": 1,
+                                    "maxLength": 160
+                                  }
+                                },
+                                "required": ["modeId", "value"]
+                              }
+                            },
+                            "required": ["categories"]
+                          },
+                          "when": {
+                            "type": ["object", "null"],
+                            "properties": {
+                              "modeId": {
+                                "type": ["string", "null"],
+                                "minLength": 1,
+                                "maxLength": 160
+                              },
+                              "value": {
+                                "type": ["string", "null"],
+                                "minLength": 1,
+                                "maxLength": 160
+                              }
+                            },
+                            "required": ["modeId", "value"]
+                          }
+                        },
+                        "required": ["connectorType", "purpose", "source"]
+                      }
+                    },
+                    "when": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "modeId": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        },
+                        "value": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        }
+                      },
+                      "required": ["modeId", "value"]
+                    },
+                    "requiredWhen": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "modeId": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        },
+                        "value": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        }
+                      },
+                      "required": ["modeId", "value"]
+                    },
+                    "independentCableGroup": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    }
+                  },
+                  "required": ["requirementId", "required", "load", "accepts"]
+                }
+              },
+              "outputs": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "portId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "connectorType": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "purposes": {
+                      "minItems": 1,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160
+                      }
+                    },
+                    "rails": {
+                      "minItems": 1,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "voltageV": {
+                            "type": ["number", "null"],
+                            "exclusiveMinimum": 0,
+                            "maximum": 100
+                          },
+                          "maximumCurrentA": {
+                            "type": ["number", "null"],
+                            "minimum": 0,
+                            "maximum": 1000
+                          }
+                        },
+                        "required": ["voltageV"]
+                      }
+                    },
+                    "budgetId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "targetPartIds": {
+                      "minItems": 1,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160
+                      }
+                    },
+                    "conflictsWithPortIds": {
+                      "minItems": 0,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160
+                      }
+                    },
+                    "when": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "modeId": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        },
+                        "value": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 160
+                        }
+                      },
+                      "required": ["modeId", "value"]
+                    }
+                  },
+                  "required": ["portId", "connectorType", "purposes"]
+                }
+              },
+              "budgets": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "budgetId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "rails": {
+                      "minItems": 1,
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "voltageV": {
+                            "type": ["number", "null"],
+                            "exclusiveMinimum": 0,
+                            "maximum": 100
+                          },
+                          "maximumCurrentA": {
+                            "type": ["number", "null"],
+                            "minimum": 0,
+                            "maximum": 1000
+                          }
+                        },
+                        "required": ["voltageV"]
+                      }
+                    },
+                    "upstreamRequirementId": {
+                      "type": ["string", "null"],
+                      "minLength": 1,
+                      "maxLength": 160
+                    }
+                  },
+                  "required": ["budgetId", "rails"]
+                }
+              },
+              "cableType": {
+                "type": ["string", "null"],
+                "enum": ["fixed", "modular", null]
+              },
+              "cableFamily": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 160
+              }
+            },
+            "required": ["nodeId", "kind", "installation", "inputs", "outputs"]
+          }
+        },
+        "approvedCableFamilies": {
+          "type": ["object", "null"],
+          "properties": {
+            "complete": {
+              "type": ["boolean", "null"]
+            },
+            "values": {
+              "minItems": 0,
+              "type": ["array", "null"],
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              }
+            }
+          },
+          "required": ["complete", "values"]
+        }
+      },
+      "required": ["inputsComplete", "outputsComplete", "nodes"]
+    },
+    "cpuStepping": {
+      "description": "Documented cpuStepping for PC compatibility.",
+      "type": ["string", "null"],
+      "minLength": 1
+    },
+    "memoryController": {
+      "description": "Supported memory module types and numeric limits by platform.",
+      "minItems": 1,
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": ["string", "null"],
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "scope": {
+            "type": ["object", "null"],
+            "properties": {
+              "cpuPartIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "motherboardPartIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "motherboardRevisions": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "biosReleaseIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "cpuFamilyNames": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              }
+            }
+          },
+          "moduleType": {
+            "type": ["string", "null"],
+            "enum": ["Unbuffered", "Registered", "Load Reduced", null]
+          },
+          "supported": {
+            "type": ["boolean", "null"]
+          },
+          "maxModuleCapacityGb": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "maximum": 65536
+          },
+          "supportedModuleCapacitiesGb": {
+            "minItems": 1,
+            "type": ["array", "null"],
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 65536
+            }
+          },
+          "allowedInstalledModuleCounts": {
+            "minItems": 1,
+            "type": ["array", "null"],
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            }
+          },
+          "mixedModuleTypesSupported": {
+            "type": ["boolean", "null"]
+          }
+        },
+        "required": ["source", "moduleType", "supported"]
+      }
+    },
+    "memoryModes": {
+      "description": "Documented memory profiles and data rates by population.",
+      "minItems": 1,
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": ["string", "null"],
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "scope": {
+            "type": ["object", "null"],
+            "properties": {
+              "cpuPartIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "motherboardPartIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "motherboardRevisions": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "biosReleaseIds": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "cpuFamilyNames": {
+                "minItems": 1,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              }
+            }
+          },
+          "kind": {
+            "type": ["string", "null"],
+            "enum": ["JEDEC", "XMP", "EXPO", null]
+          },
+          "installedModuleCount": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "maximum": 64
+          },
+          "ranksPerModule": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "maximum": 16
+          },
+          "slotIds": {
+            "minItems": 1,
+            "type": ["array", "null"],
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            }
+          },
+          "maxDataRateMtS": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "maximum": 65536
+          }
+        },
+        "required": ["source", "kind", "installedModuleCount", "maxDataRateMtS"]
+      }
+    },
+    "cpuProductFamily": {
+      "description": "Manufacturer family of this exact CPU SKU for family-scoped evidence",
+      "type": ["object", "null"],
+      "properties": {
+        "name": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "source": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": ["name", "source"]
+    },
+    "physicalBundledCoolerPartId": {
+      "description": "Exact catalog ID of the cooler documented as bundled with this CPU variant",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "hasIntegratedGraphics": {
+      "description": "CPU only",
+      "type": ["boolean", "null"]
+    },
+    "cpuThermalPower": {
+      "description": "CPU only",
+      "type": ["object", "null"],
+      "properties": {
+        "maximumPowerW": {
+          "type": ["number", "null"],
+          "exclusiveMinimum": 0
+        },
+        "basis": {
+          "type": ["string", "null"],
+          "enum": ["maximumTurboPower", "pl2", "ppt", "configuredLimit", null]
+        },
+        "source": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": ["maximumPowerW", "basis", "source"]
+    },
+    "processorBasePowerW": {
+      "description": "Intel Processor Base Power in watts.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "weight": {
+      "description": "Product weight in grams for one complete, usable unit of this exact variant. Exclude retail packaging, shipping materials, multipack totals, and load capacity. Leave unset when the product is digital, the weight is unknown, or the source does not clearly identify product weight.",
+      "type": ["number", "null"],
+      "exclusiveMinimum": 0
+    },
+    "series": {
+      "description": "The normalized CPU family bucket the product belongs to (e.g., Ryzen 7 9000, Core i7 14000, Core Ultra 5 200)",
+      "type": ["string", "null"]
+    },
+    "microarchitecture": {
+      "description": "The underlying design and organization of the processor's core logic (e.g., Raptor Lake Refresh, Zen 4)",
+      "type": ["string", "null"]
+    },
+    "coreFamily": {
+      "description": "The specific core family (e.g., Raptor Cove, Granite Ridge)",
+      "type": ["string", "null"]
+    },
+    "socket": {
+      "description": "The physical connector on the motherboard that the CPU plugs into (e.g., LGA 1851, AM5, LGA 1700)",
+      "type": ["string", "null"],
+      "enum": [
+        "AM5",
+        "AM4",
+        "AM3+",
+        "AM3",
+        "AM2+",
+        "AM2",
+        "AM1",
+        "FM2+",
+        "FM2",
+        "FM1",
+        "sWRX8",
+        "sTR5",
+        "sTRX4",
+        "sTR4",
+        "TR4",
+        "LGA 1954",
+        "LGA 1851",
+        "LGA 1700",
+        "LGA 1200",
+        "LGA 1151",
+        "LGA 1151v2",
+        "LGA 1150",
+        "LGA 1155",
+        "LGA 1156",
+        "LGA 2066",
+        "LGA 2011-3",
+        "LGA 2011-3 Narrow",
+        "LGA 2011",
+        "LGA 1366",
+        "LGA 1356",
+        "LGA 775",
+        "LGA 7529",
+        "LGA 4710",
+        "LGA 4677",
+        "LGA 4189",
+        "LGA 3647",
+        "LGA 1121",
+        "G34",
+        "SP6",
+        "SP5",
+        "SP3",
+        "2 x LGA 2011",
+        "2 x LGA 2011-3",
+        "2 x LGA 2011-3 Narrow",
+        "2 x LGA 1366",
+        "2 x G34",
+        "Integrated Atom",
+        "Integrated Xeon D",
+        "Integrated Pentium",
+        "Integrated AMD",
+        null
+      ]
+    },
+    "cores": {
+      "type": ["object", "null"],
+      "properties": {
+        "total": {
+          "description": "The number of independent processing units (physical cores) within the CPU",
+          "type": ["number", "null"]
+        },
+        "performance": {
+          "description": "The number of performance cores (hybrid CPUs only)",
+          "type": ["number", "null"]
+        },
+        "efficiency": {
+          "description": "The number of efficiency cores (hybrid CPUs only)",
+          "type": ["number", "null"]
+        },
+        "threads": {
+          "description": "The number of logical threads the CPU can handle",
+          "type": ["number", "null"]
+        }
+      }
+    },
+    "clocks": {
+      "type": ["object", "null"],
+      "properties": {
+        "performance": {
+          "type": ["object", "null"],
+          "properties": {
+            "base": {
+              "description": "The base clock speed of the performance cores in GHz",
+              "type": ["number", "null"]
+            },
+            "boost": {
+              "description": "The maximum boost clock speed of the performance cores in GHz",
+              "type": ["number", "null"]
+            }
+          }
+        },
+        "efficiency": {
+          "type": ["object", "null"],
+          "properties": {
+            "base": {
+              "description": "The base clock speed of the efficiency cores in GHz (if applicable)",
+              "type": ["number", "null"]
+            },
+            "boost": {
+              "description": "The maximum boost clock speed of the efficiency cores in GHz (if applicable)",
+              "type": ["number", "null"]
+            }
+          }
+        }
+      }
+    },
+    "cache": {
+      "type": ["object", "null"],
+      "properties": {
+        "l1": {
+          "description": "Breakdown of L1 cache configuration",
+          "type": ["string", "null"]
+        },
+        "l2": {
+          "description": "The total amount of L2 cache in MB",
+          "type": ["number", "null"]
+        },
+        "l3": {
+          "description": "The total amount of L3 cache in MB",
+          "type": ["number", "null"]
+        }
+      }
+    },
+    "specifications": {
+      "type": ["object", "null"],
+      "properties": {
+        "tdp": {
+          "description": "Thermal Design Power: the maximum heat the CPU generates that the cooling system must dissipate, in Watts",
+          "type": ["number", "null"]
+        },
+        "ppt": {
+          "description": "The Package Power Tracking limit of the CPU in Watts (maximum sustained power consumption)",
+          "type": ["number", "null"]
+        },
+        "integratedGraphics": {
+          "type": ["object", "null"],
+          "properties": {
+            "model": {
+              "description": "The built-in graphics processor included on the CPU die (e.g., Intel UHD 770, AMD Radeon Graphics)",
+              "type": ["string", "null"]
+            },
+            "baseClock": {
+              "description": "Base clock of integrated graphics",
+              "type": ["number", "null"]
+            },
+            "boostClock": {
+              "description": "Boost clock of integrated graphics",
+              "type": ["number", "null"]
+            },
+            "shaderCount": {
+              "description": "Number of shaders in the integrated graphics",
+              "type": ["number", "null"]
+            }
+          },
+          "required": ["model"]
+        },
+        "eccSupport": {
+          "description": "Whether the CPU supports Error-Correcting Code memory",
+          "type": ["boolean", "null"]
+        },
+        "includesCooler": {
+          "description": "Whether a cooling solution is bundled with the processor in the box",
+          "type": ["boolean", "null"]
+        },
+        "packaging": {
+          "description": "The type of packaging the CPU comes in (e.g., Boxed, OEM/Tray)",
+          "type": ["string", "null"],
+          "enum": ["Boxed", "OEM/Tray", null]
+        },
+        "lithography": {
+          "description": "The manufacturing process technology used. Can be multiple process technologies if chiplet design",
+          "type": ["string", "null"]
+        },
+        "simultaneousMultithreading": {
+          "description": "Whether the CPU supports simultaneous multithreading (SMT), also known as hyperthreading",
+          "type": ["boolean", "null"]
+        },
+        "memory": {
+          "type": ["object", "null"],
+          "properties": {
+            "maxSupport": {
+              "description": "Max supported memory in GB",
+              "type": ["number", "null"]
+            },
+            "types": {
+              "description": "The type of RAM supported by the CPU's memory controller (e.g., DDR4, DDR5)",
+              "type": ["array", "null"],
+              "items": {
+                "type": "string",
+                "enum": ["DDR5", "DDR4", "DDR3", "DDR2", "DDR1"]
+              }
+            },
+            "channels": {
+              "description": "Max supported memory channels",
+              "type": ["number", "null"]
+            }
+          }
+        }
+      }
+    },
+    "general_product_information": {
+      "type": ["object", "null"],
+      "description": "General product information and retailer SKUs",
+      "properties": {
+        "amazon_sku": {
+          "type": ["string", "null"],
+          "description": "Amazon product SKU"
+        },
+        "newegg_sku": {
+          "type": ["string", "null"],
+          "description": "Newegg product SKU"
+        },
+        "bestbuy_sku": {
+          "type": ["number", "null"],
+          "description": "Best Buy product SKU"
+        },
+        "walmart_sku": {
+          "type": ["number", "null"],
+          "description": "Walmart product SKU"
+        },
+        "adorama_sku": {
+          "type": ["string", "null"],
+          "description": "Adorama product SKU"
+        },
+        "ibuypower_sku": {
+          "type": ["string", "null"],
+          "description": "iBuyPower product SKU"
+        },
+        "hyte_sku": {
+          "type": ["string", "null"],
+          "description": "HYTE product SKU"
+        },
+        "lttstore_sku": {
+          "type": ["string", "null"],
+          "description": "LTTStore product SKU"
+        },
+        "manufacturer_url": {
+          "type": ["string", "null"],
+          "description": "Official manufacturer product URL"
+        }
+      }
+    },
+    "metadata": {
+      "type": ["object", "null"],
+      "properties": {
+        "name": {
+          "description": "Full product name Prefer manufacturer + product family + processor number/suffix. Exclude generic category words like 'processor' or 'CPU' unless they are part of the marketed family name. Exclude cache, frequency, and other trailing spec text. Example: Intel Core Ultra 5 250K Plus, AMD Ryzen 7 9800X3D",
+          "type": ["string", "null"]
+        },
+        "manufacturer": {
+          "description": "CPU manufacturer",
+          "type": ["string", "null"]
+        },
+        "part_numbers": {
+          "description": "Array of manufacturer's part numbers/SKUs",
+          "type": ["array", "null"],
+          "items": {
+            "type": "string"
+          }
+        },
+        "series": {
+          "description": "Product series name Use the exact reference name first; if there is no reliable reference name, use the exact source product name. Return the normalized family bucket that groups nearby SKUs together — not the full SKU and not the bare tier alone. Include the family number when the naming scheme uses one. Do NOT include the manufacturer name (Intel/AMD) in Series — that belongs in `manufacturer`. Full SKU identifiers belong in `variant`. Reject broad marketing labels like 'Intel Core Ultra Processors (Series 2)' unless they exactly match the canonical family bucket. Examples: 'Intel Core Ultra 5 250K Plus' → series='Core Ultra 5 200'. 'Intel Core i7-14700K' → series='Core i7 14000'. 'AMD Ryzen 7 9800X3D' → series='Ryzen 7 9000'. Wrong outputs for the same examples would be: 'Intel Core Ultra 5 200', 'Core Ultra 5', '250K Plus', or 'Series 2'.",
+          "type": ["string", "null"]
+        },
+        "variant": {
+          "description": "Specific variant in the series Use the exact model number and suffix that identify the specific SKU inside the series family bucket. Examples: 'Intel Core Ultra 5 250K Plus' → variant='250K Plus' (with series='Core Ultra 5 200'). 'Intel Core i9-14900KS' → variant='14900KS'. 'AMD Ryzen 7 9800X3D' → variant='9800X3D' (with series='Ryzen 7 9000').",
+          "type": ["string", "null"]
+        },
+        "releaseYear": {
+          "description": "Year of release",
+          "type": ["number", "null"]
+        },
+        "last_manually_spec_verified_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of when the part specs were last manually verified by a human"
+        }
+      },
+      "required": ["name"]
+    },
+    "identifiers": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Monotonically increasing identity snapshot version"
+            },
+            "identifiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["upc", "ean", "gtin", "mpn"]
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "region": {
+                    "default": "all",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["type", "value", "region"],
+                "additionalProperties": false
+              },
+              "description": "Canonical product identifiers"
+            },
+            "retailer_listings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "channel": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_product_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "pricing_enabled": {
+                    "type": "boolean"
+                  },
+                  "excluded_source_offer_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512
+                    }
+                  },
+                  "verified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "source",
+                  "channel",
+                  "source_product_id",
+                  "pricing_enabled",
+                  "verified"
+                ],
+                "additionalProperties": false
+              },
+              "description": "Canonical retailer product listings used for pricing"
+            }
+          },
+          "required": ["version", "identifiers", "retailer_listings"],
+          "additionalProperties": false,
+          "description": "Current versioned product identity snapshot used for retailer and pricing matching"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "revision": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?(?:Z))$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Timestamp of the most recent pricing identity change. Keep this value when submitting an edit."
+            },
+            "identifiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["upc", "ean", "gtin", "mpn"]
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "region": {
+                    "default": "all",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["type", "value", "region"],
+                "additionalProperties": false
+              },
+              "description": "Canonical product identifiers"
+            },
+            "retailer_listings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "channel": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_product_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["source", "channel", "source_product_id"],
+                "additionalProperties": false
+              },
+              "description": "Current retailer SKUs used for pricing, one per retailer and channel"
+            }
+          },
+          "required": ["revision", "identifiers", "retailer_listings"],
+          "additionalProperties": false,
+          "description": "Current trade identifiers and retailer SKUs"
+        }
+      ]
+    }
+  }
+}

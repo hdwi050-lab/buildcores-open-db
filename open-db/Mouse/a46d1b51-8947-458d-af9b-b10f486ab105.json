@@ -1,0 +1,21 @@
+{
+  "opendb_id": "a46d1b51-8947-458d-af9b-b10f486ab105",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim 97783 Wireless Optical Mouse in Purple / Black",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "97783",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

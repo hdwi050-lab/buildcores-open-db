@@ -1,0 +1,33 @@
+{
+  "opendb_id": "44447353-8911-44f8-a280-ddd0e5d4d762",
+  "metadata": {
+    "name": "IKEA KALLAX / LAGKAPTEN Workstation 57 7/8x62 5/8x57 5/8 \"",
+    "manufacturer": "IKEA",
+    "variant": "57 7/8x62 5/8x57 5/8 \""
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/kallax-lagkapten-workstation-white-s79481652/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "s79481652",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "s79481652"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "s79481652"
+      }
+    ]
+  }
+}

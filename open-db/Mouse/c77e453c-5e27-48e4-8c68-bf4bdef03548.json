@@ -1,0 +1,21 @@
+{
+  "opendb_id": "c77e453c-5e27-48e4-8c68-bf4bdef03548",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Adesso iMouse E55 Wireless Optical Mouse",
+    "manufacturer": "Adesso"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "IMOUSEE55",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

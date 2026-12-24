@@ -1,0 +1,59 @@
+{
+  "opendb_id": "c951d41a-3148-4c1a-a9b2-7376ff8b4c47",
+  "wattage": 850,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Full",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 1,
+    "pcie_6_plus_2_pin": 3,
+    "sata": 10,
+    "molex_4_pin": 2,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Phanteks AMP GH Black 850W Fully Modular 80+ Gold Certified",
+    "manufacturer": "Phanteks",
+    "series": "AMP",
+    "variant": "850W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-12-17T16:13:57.935Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0886523510413",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PH-P850GH_BK01",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PH-P850GH_BK01_EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PH-P850GH_BK01_UK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "PSU2499"
+      }
+    ]
+  }
+}

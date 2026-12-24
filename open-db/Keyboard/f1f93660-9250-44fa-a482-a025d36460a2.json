@@ -1,0 +1,22 @@
+{
+  "opendb_id": "f1f93660-9250-44fa-a482-a025d36460a2",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Cherry G81-1800LPMUS-2 Mechanical Mini Wired Keyboard",
+    "manufacturer": "Cherry"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G81-1800LPMUS-2",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

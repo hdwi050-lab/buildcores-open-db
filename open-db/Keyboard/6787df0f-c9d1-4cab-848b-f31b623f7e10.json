@@ -1,0 +1,22 @@
+{
+  "opendb_id": "6787df0f-c9d1-4cab-848b-f31b623f7e10",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Vortex KBT PURE Wired Mini Cherry MX Brown Mechanical Keyboard",
+    "manufacturer": "Vortex"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PFCN6600-BEAVO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

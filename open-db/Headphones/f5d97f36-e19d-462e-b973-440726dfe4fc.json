@@ -1,0 +1,25 @@
+{
+  "opendb_id": "f5d97f36-e19d-462e-b973-440726dfe4fc",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Sennheiser HD 8 DJ Closed-Back Headphones",
+    "manufacturer": "Sennheiser"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HD 8 DJ",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

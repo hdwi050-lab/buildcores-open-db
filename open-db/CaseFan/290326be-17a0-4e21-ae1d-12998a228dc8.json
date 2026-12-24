@@ -1,0 +1,30 @@
+{
+  "opendb_id": "290326be-17a0-4e21-ae1d-12998a228dc8",
+  "size": 120,
+  "color": [],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 36.72,
+  "max_airflow": null,
+  "min_noise_level": 24.3,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "White",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Cougar Vortex 120mm White 36.72 CFM 1-Pack",
+    "manufacturer": "COUGAR",
+    "series": "Vortex",
+    "variant": "120mm "
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

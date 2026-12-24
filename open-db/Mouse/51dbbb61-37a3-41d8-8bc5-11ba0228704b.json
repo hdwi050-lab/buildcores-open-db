@@ -1,0 +1,22 @@
+{
+  "opendb_id": "51dbbb61-37a3-41d8-8bc5-11ba0228704b",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "HAVIT HV-MS735 Black Wired Optical Mouse",
+    "manufacturer": "havit"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HV-MS735",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

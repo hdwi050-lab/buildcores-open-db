@@ -1,0 +1,22 @@
+{
+  "opendb_id": "778ba3eb-5d38-460c-b03b-d238825c2493",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Lenovo 40K9200 Wired Optical Mouse",
+    "manufacturer": "Lenovo"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "40K9200",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

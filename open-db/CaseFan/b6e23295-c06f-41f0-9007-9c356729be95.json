@@ -1,0 +1,29 @@
+{
+  "opendb_id": "b6e23295-c06f-41f0-9007-9c356729be95",
+  "size": 120,
+  "color": ["WHITE"],
+  "quantity": 1,
+  "min_airflow": 70.52,
+  "max_airflow": null,
+  "min_noise_level": 26.1,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "BitFenix Spectre Pro 120mm White PWM 70.52 CFM",
+    "manufacturer": "BitFenix",
+    "series": "Spectre",
+    "variant": "120mm White"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

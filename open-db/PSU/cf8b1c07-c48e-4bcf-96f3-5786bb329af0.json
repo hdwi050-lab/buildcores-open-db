@@ -1,0 +1,63 @@
+{
+  "opendb_id": "cf8b1c07-c48e-4bcf-96f3-5786bb329af0",
+  "wattage": 1000,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Platinum",
+  "modular": "Full",
+  "color": ["BLACK", "GREY"],
+  "lighting": [],
+  "length": 160,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 1,
+    "pcie_6_plus_2_pin": 5,
+    "sata": 8,
+    "molex_4_pin": 4,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Deepcool PX1000P Black / Silver ATX 1000W Fully Modular 80+ Platinum Certified",
+    "manufacturer": "DeepCool",
+    "series": "PX1000P",
+    "variant": "1000W Platinum"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-AU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-BP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-UK",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-US",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PXA00P-FC0B-WO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

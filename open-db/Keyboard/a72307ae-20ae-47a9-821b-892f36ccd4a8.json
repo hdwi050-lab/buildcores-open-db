@@ -1,0 +1,22 @@
+{
+  "opendb_id": "a72307ae-20ae-47a9-821b-892f36ccd4a8",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Ducky One 3 RGB Wired Gaming Keyboard",
+    "manufacturer": "Ducky"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DKON2108ST-PUSPDMIWHHC2",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

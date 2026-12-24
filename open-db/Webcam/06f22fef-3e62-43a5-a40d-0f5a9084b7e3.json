@@ -1,0 +1,21 @@
+{
+  "opendb_id": "06f22fef-3e62-43a5-a40d-0f5a9084b7e3",
+  "connectivity_type": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Logitech C310 720p Webcam",
+    "manufacturer": "Logitech"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "960-000585",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

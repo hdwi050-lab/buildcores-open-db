@@ -1,0 +1,22 @@
+{
+  "opendb_id": "74e9f2d5-e70e-4663-946b-194e70483b8e",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Kensington K64338 Wired Standard Keyboard",
+    "manufacturer": "Kensington"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K64338",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

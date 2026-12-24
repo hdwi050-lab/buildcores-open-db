@@ -1,0 +1,22 @@
+{
+  "opendb_id": "724aa62e-2ea2-4cee-ada2-f77a864bd90c",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Targus TG-AMW51US Wired Laser Mouse",
+    "manufacturer": "Targus"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TG-AMW51US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

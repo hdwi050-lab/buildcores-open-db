@@ -1,0 +1,24 @@
+{
+  "opendb_id": "477281aa-8bfd-43bd-b8da-49874f6ead6d",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Philips SHE2100PK28 Wired Closed-Back Earbud (Pink / White)",
+    "manufacturer": "Philips"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SHE2100PK28",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

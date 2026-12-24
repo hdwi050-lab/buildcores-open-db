@@ -1,0 +1,25 @@
+{
+  "opendb_id": "62aee673-5714-48b6-ab70-010d1772cf4b",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Antec BXH-100 WHI Closed In-Ear Headphones",
+    "manufacturer": "Antec"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "BXH-100 WHI",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "opendb_id": "76602b92-f608-42cc-9a91-f95cc22e0894",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "SteelSeries 62041 Optical Wired Gaming Mouse",
+    "manufacturer": "SteelSeries"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-19T03:05:00.172Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "62041",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "25752495"
+      }
+    ]
+  }
+}

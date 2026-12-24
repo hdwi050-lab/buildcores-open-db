@@ -1,0 +1,19 @@
+{
+  "opendb_id": "e50797b0-ee8e-4621-9b9e-e35973ee7625",
+  "metadata": {
+    "name": "Arctic MX-5 8g Thermal Paste",
+    "manufacturer": "ARCTIC"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ACTCP00055A",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

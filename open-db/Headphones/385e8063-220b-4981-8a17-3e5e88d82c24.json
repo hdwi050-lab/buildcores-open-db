@@ -1,0 +1,25 @@
+{
+  "opendb_id": "385e8063-220b-4981-8a17-3e5e88d82c24",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Koss KMO15G Closed Camo Headphones",
+    "manufacturer": "Koss"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KMO15G",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

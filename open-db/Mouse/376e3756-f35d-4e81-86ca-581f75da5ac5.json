@@ -1,0 +1,17 @@
+{
+  "opendb_id": "376e3756-f35d-4e81-86ca-581f75da5ac5",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "Flickshot Evora Pro LHD",
+    "manufacturer": "Flickshot",
+    "series": "Evora Pro",
+    "variant": "LHD"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

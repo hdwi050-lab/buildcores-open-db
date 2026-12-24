@@ -1,0 +1,24 @@
+{
+  "opendb_id": "0f871f65-9305-4e43-a1b4-7f4c02b3d9ff",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Audio-Technica ATH-ES33BK Closed-Back Headphones",
+    "manufacturer": "Audio-Technica"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ATH-ES33BK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

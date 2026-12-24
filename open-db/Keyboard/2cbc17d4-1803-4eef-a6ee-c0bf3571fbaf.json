@@ -1,0 +1,22 @@
+{
+  "opendb_id": "2cbc17d4-1803-4eef-a6ee-c0bf3571fbaf",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Ducky One 2 Mini RGB Wired Standard Keyboard",
+    "manufacturer": "Ducky"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "DKON1861ST-BUSPDAZT1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

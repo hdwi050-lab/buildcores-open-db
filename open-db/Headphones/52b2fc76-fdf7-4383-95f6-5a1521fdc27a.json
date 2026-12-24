@@ -1,0 +1,24 @@
+{
+  "opendb_id": "52b2fc76-fdf7-4383-95f6-5a1521fdc27a",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Final Adagio V Closed Earbuds",
+    "manufacturer": "Final"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "FI-AD5DSS3",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "opendb_id": "1106310e-ab5e-40a6-b1b0-bdc21ac6c60e",
+  "metadata": {
+    "name": "IKEA TONSTAD Desk 55 1/8x29 1/2 \"",
+    "manufacturer": "IKEA",
+    "variant": "55 1/8x29 1/2 \""
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/tonstad-desk-brown-stained-oak-veneer-20538212/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "20538212",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "20538212"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "20538212"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "opendb_id": "294aae3e-f2ce-409b-b481-bd260e0e7331",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Adesso AKB-420UB Wired Standard Touchpad Keyboard",
+    "manufacturer": "Adesso"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AKB-420UB",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

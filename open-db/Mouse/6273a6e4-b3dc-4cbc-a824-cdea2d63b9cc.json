@@ -1,0 +1,21 @@
+{
+  "opendb_id": "6273a6e4-b3dc-4cbc-a824-cdea2d63b9cc",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim Nano Wireless Optical Mouse",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "96900",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

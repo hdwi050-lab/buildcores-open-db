@@ -1,0 +1,24 @@
+{
+  "opendb_id": "5afd0605-dfbf-4619-b8e3-0920058d070d",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Shure SRH550DJ Closed Headphones",
+    "manufacturer": "Shure"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "70700016",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

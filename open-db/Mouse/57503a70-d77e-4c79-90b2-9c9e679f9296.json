@@ -1,0 +1,21 @@
+{
+  "opendb_id": "57503a70-d77e-4c79-90b2-9c9e679f9296",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim 97670 Wireless Optical Mouse",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "97670",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

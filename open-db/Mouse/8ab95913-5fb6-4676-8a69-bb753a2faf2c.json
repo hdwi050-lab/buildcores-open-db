@@ -1,0 +1,21 @@
+{
+  "opendb_id": "8ab95913-5fb6-4676-8a69-bb753a2faf2c",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Gigabyte AIRE M73 Wireless Optical Mouse",
+    "manufacturer": "Gigabyte"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GM-AIRE M73",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

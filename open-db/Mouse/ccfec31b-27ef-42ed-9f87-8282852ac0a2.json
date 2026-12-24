@@ -1,0 +1,22 @@
+{
+  "opendb_id": "ccfec31b-27ef-42ed-9f87-8282852ac0a2",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Thermaltake Tt eSPORTS Iris Optical RGB HATSUNE MIKU Edition Wired Gaming Mouse",
+    "manufacturer": "Thermaltake"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MO-IRS-WDOHBK-09",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

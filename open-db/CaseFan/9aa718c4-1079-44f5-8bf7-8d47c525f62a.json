@@ -1,0 +1,29 @@
+{
+  "opendb_id": "9aa718c4-1079-44f5-8bf7-8d47c525f62a",
+  "size": 120,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 51.3,
+  "max_airflow": null,
+  "min_noise_level": 22.5,
+  "max_noise_level": null,
+  "pwm": true,
+  "led": "Green",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "BitFenix Spectre 120mm Translucent Black PWM Green 51.3 CFM 1-Pack",
+    "manufacturer": "BitFenix",
+    "series": "Spectre",
+    "variant": "120mm Translucent Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

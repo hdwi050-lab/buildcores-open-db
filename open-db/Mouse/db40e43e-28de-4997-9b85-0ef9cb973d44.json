@@ -1,0 +1,22 @@
+{
+  "opendb_id": "db40e43e-28de-4997-9b85-0ef9cb973d44",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Acco Kensington K72422WW Wireless Optical Mouse",
+    "manufacturer": "Acco"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K72422WW",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "opendb_id": "1786b946-d3bb-4740-a431-00586ee39b3c",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Creative Labs HS-420 Closed Headphones",
+    "manufacturer": "Creative Labs"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "EF0400AA001",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "f05a3fd3-2ba6-4827-b1cf-4427ec5482bc",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 45.2,
+  "max_airflow": null,
+  "min_noise_level": 31,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "RGB",
+  "connector": "3-pin + Proprietary RGB",
+  "controller": "Manual",
+  "static_pressure": 1.05,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "GAMDIAS AEOLus M1 120mm Black RGB 45.2 CFM",
+    "manufacturer": "GAMDIAS",
+    "series": "AEOLus",
+    "variant": "120mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "opendb_id": "c4e3d346-c9ab-40e4-bc56-1ceb2b88e764",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "HiFiMAN HE500 Open-Back Headphones",
+    "manufacturer": "HiFiMAN"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HE500",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

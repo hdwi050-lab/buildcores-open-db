@@ -1,0 +1,25 @@
+{
+  "opendb_id": "76c01eec-7857-4e67-9168-d458dd31e5b1",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "GameStop TWS Wireless Closed Earbuds with Microphone",
+    "manufacturer": "GameStop"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "VG22-GSPL-TWSEARBUDS",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

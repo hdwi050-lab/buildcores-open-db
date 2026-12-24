@@ -1,0 +1,63 @@
+{
+  "opendb_id": "62d615ea-75ca-4232-8dee-279ea88abc60",
+  "wattage": 650,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Full",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 1,
+    "pcie_6_plus_2_pin": 3,
+    "sata": 8,
+    "molex_4_pin": 2,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Deepcool PN650M ATX 650W Fully Modular 80+ Gold Certified",
+    "manufacturer": "DeepCool",
+    "series": "PN650M",
+    "variant": "650W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PN650M",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PN650M-AMAZON",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN650M-FC0B-EU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN650M-FC0B-UK",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN650M-FC0B-US",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "R-PN650M-FC0B-WO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

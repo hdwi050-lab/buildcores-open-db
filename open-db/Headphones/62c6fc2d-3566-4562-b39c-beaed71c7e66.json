@@ -1,0 +1,24 @@
+{
+  "opendb_id": "62c6fc2d-3566-4562-b39c-beaed71c7e66",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Panasonic RP-HV41-K In-Ear Closed Headphones",
+    "manufacturer": "Panasonic"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RP-HV41-K",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

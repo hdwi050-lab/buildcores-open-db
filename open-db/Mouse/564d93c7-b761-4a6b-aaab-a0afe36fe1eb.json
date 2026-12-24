@@ -1,0 +1,21 @@
+{
+  "opendb_id": "564d93c7-b761-4a6b-aaab-a0afe36fe1eb",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "3M EM550GPL Wireless Optical Mouse",
+    "manufacturer": "3M"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "EM550GPL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

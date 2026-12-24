@@ -1,0 +1,27 @@
+{
+  "opendb_id": "6aaabc3e-e2e4-4156-9e11-a3df90abe28a",
+  "capacity": 14000,
+  "storage_type": "HDD",
+  "form_factor": "3.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Toshiba X300 14TB 3.5\" HDD 7200RPM SATA",
+    "manufacturer": "Toshiba",
+    "series": "X300",
+    "variant": "14000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HDWR31EXZSTA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

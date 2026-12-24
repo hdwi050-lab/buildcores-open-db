@@ -1,0 +1,24 @@
+{
+  "opendb_id": "3b7f94e6-cddd-44a8-ba09-d0aa1749f65a",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser Amperior-BL Closed-Back Headphones",
+    "manufacturer": "Sennheiser"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AMPERIOR-SIL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

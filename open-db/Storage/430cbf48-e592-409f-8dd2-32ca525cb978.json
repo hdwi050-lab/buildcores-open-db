@@ -1,0 +1,27 @@
+{
+  "opendb_id": "430cbf48-e592-409f-8dd2-32ca525cb978",
+  "capacity": 3000,
+  "storage_type": "HDD",
+  "form_factor": "3.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Seagate Constellation ES.3 3TB HDD 3.5\" 7200RPM SATA",
+    "manufacturer": "Seagate",
+    "series": "Constellation",
+    "variant": "3000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ST3000NM0033",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

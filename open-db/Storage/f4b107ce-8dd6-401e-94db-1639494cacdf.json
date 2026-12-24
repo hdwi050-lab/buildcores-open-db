@@ -1,0 +1,27 @@
+{
+  "opendb_id": "f4b107ce-8dd6-401e-94db-1639494cacdf",
+  "capacity": 275,
+  "storage_type": "SSD",
+  "form_factor": "M.2-2280",
+  "interface": "M.2 SATA",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Crucial MX300 275GB M.2-2280 SSD SATA",
+    "manufacturer": "Crucial",
+    "series": "MX300",
+    "variant": "275GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CT275MX300SSD4",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

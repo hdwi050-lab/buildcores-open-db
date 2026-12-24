@@ -1,0 +1,24 @@
+{
+  "opendb_id": "3d7798d9-5c05-4a55-9625-af5f0da69b5a",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser MOMENTUM 4 Closed-Back Headphones",
+    "manufacturer": "Sennheiser"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "700385                                                    M4AEBT JD",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

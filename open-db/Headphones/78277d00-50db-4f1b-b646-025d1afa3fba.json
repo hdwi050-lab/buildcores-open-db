@@ -1,0 +1,25 @@
+{
+  "opendb_id": "78277d00-50db-4f1b-b646-025d1afa3fba",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Astro A38 Closed Gaming Headset",
+    "manufacturer": "Astro"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "3AH38-HBW9Y-100",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

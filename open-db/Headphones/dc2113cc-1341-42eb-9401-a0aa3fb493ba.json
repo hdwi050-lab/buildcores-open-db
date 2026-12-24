@@ -1,0 +1,24 @@
+{
+  "opendb_id": "dc2113cc-1341-42eb-9401-a0aa3fb493ba",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser MX 365 Blue Closed Earbud",
+    "manufacturer": "Sennheiser"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MX 365 Blue",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

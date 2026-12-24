@@ -1,0 +1,27 @@
+{
+  "opendb_id": "c0fc0f60-8d1b-46e3-9187-5c4727a9a299",
+  "capacity": 256,
+  "storage_type": "SSD",
+  "form_factor": "M.2-2280",
+  "interface": "M.2 PCIe 3.0 x4",
+  "nvme": true,
+  "lighting": [],
+  "metadata": {
+    "name": "Asura Genesis Xtreme 256GB M.2 SSD NVMe",
+    "manufacturer": "Asura",
+    "series": "Genesis",
+    "variant": "256GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AGX0256BK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

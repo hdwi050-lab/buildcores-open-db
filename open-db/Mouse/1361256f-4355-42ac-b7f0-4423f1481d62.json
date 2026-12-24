@@ -1,0 +1,28 @@
+{
+  "opendb_id": "1361256f-4355-42ac-b7f0-4423f1481d62",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Monoprice Executor Wired Laser Gaming Mouse",
+    "manufacturer": "Monoprice"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-15T17:06:33.225Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "9286",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "26209705"
+      }
+    ]
+  }
+}

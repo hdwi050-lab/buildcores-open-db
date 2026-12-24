@@ -1,0 +1,24 @@
+{
+  "opendb_id": "ecac3652-b443-44f0-8800-d9c3ae9f8aa0",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Thermaltake DRACCO Closed-Back Multicolor Headphones",
+    "manufacturer": "Thermaltake"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HT-DRA007OEYE",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

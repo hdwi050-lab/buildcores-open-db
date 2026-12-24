@@ -1,0 +1,49 @@
+{
+  "opendb_id": "fd2967b8-a97c-4ef2-9376-33553c4e6844",
+  "wattage": 450,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Bronze",
+  "modular": "Non-Modular",
+  "color": ["BLACK"],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 1,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 2,
+    "sata": 5,
+    "molex_4_pin": 2,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "FSP Group HEXA 85+ PRO Black 450W Non-Modular 80+ Bronze Certified ATX",
+    "manufacturer": "FSP Group",
+    "series": "HEXA",
+    "variant": "450W Bronze"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-15T17:06:33.225Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HA2-450",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PPA450AD01",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "6684347"
+      }
+    ]
+  }
+}

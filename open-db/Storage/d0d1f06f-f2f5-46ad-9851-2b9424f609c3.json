@@ -1,0 +1,27 @@
+{
+  "opendb_id": "d0d1f06f-f2f5-46ad-9851-2b9424f609c3",
+  "capacity": 1000,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Intel DC S3610 1.6TB SSD 2.5\" SATA",
+    "manufacturer": "Intel",
+    "series": "DC",
+    "variant": "1000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SSDSC2BX016T4P",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

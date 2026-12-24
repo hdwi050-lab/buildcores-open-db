@@ -1,0 +1,31 @@
+{
+  "opendb_id": "f9e55c30-b5bb-4ebd-9fa8-28b79e606f50",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Plantronics Blackwire 5220 Wired Closed Headphones",
+    "manufacturer": "Plantronics"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-12-04T03:05:00.174Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "5220",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "5101580"
+      }
+    ]
+  }
+}

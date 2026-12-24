@@ -1,0 +1,27 @@
+{
+  "opendb_id": "06117808-ae4d-488b-a20e-67a409a57643",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Asus ROG Strix Impact II Electro Punk Wired Optical Gaming Mouse",
+    "manufacturer": "ASUS"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "90MP01U0-BMUA00",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "P512 ROG STRIX IMPACT II EP",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "opendb_id": "c8f3d186-8986-40e0-82b1-f14d0c62b083",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Microsoft Mobile Mouse 3500 Wireless Optical Mouse",
+    "manufacturer": "Microsoft"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GMF-00014",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "opendb_id": "6dd8769a-095d-4df7-9e04-0acb7c797fab",
+  "wattage": 650,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Bronze",
+  "modular": "Full",
+  "color": [],
+  "lighting": [],
+  "length": 139,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 0,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 0,
+    "sata": 6,
+    "molex_4_pin": 0,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "Thermaltake Toughpower XT 650W Fully Modular 80+ Bronze Certified",
+    "manufacturer": "Thermaltake",
+    "series": "Toughpower",
+    "variant": "650W Bronze"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "W0227RU",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

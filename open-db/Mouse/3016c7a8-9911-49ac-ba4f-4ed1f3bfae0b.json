@@ -1,0 +1,21 @@
+{
+  "opendb_id": "3016c7a8-9911-49ac-ba4f-4ed1f3bfae0b",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Cobra Mazer Optical Wired Gaming Mouse",
+    "manufacturer": "Cobra"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "EBMII",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

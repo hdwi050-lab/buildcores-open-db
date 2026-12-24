@@ -1,0 +1,21 @@
+{
+  "opendb_id": "2196248f-b4e9-4493-b09b-604d70e3f6a6",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Toshiba PA3847U-1ETB Bluetooth Wireless Laser Mouse in Black / Silver",
+    "manufacturer": "Toshiba"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PA3847U-1ETB",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

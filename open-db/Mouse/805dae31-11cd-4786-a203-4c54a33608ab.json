@@ -1,0 +1,21 @@
+{
+  "opendb_id": "805dae31-11cd-4786-a203-4c54a33608ab",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Logitech Zone Touch T400 Wireless Optical Mouse",
+    "manufacturer": "Logitech"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "910-003666",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "opendb_id": "23199301-752e-4be4-9fbe-ea0155b63a65",
+  "capacity": 1000,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Seagate FireCuda 120 1TB SSD 2.5\" SATA",
+    "manufacturer": "Seagate",
+    "series": "FireCuda",
+    "variant": "1000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ZA1000GM10001",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "ZA1000GM1A001",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

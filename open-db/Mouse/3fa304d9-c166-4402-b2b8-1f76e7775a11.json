@@ -1,0 +1,27 @@
+{
+  "opendb_id": "3fa304d9-c166-4402-b2b8-1f76e7775a11",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Samsung AA-SM7PCPB/US Wired Optical Mouse",
+    "manufacturer": "Samsung"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AA-SM7PCPB",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

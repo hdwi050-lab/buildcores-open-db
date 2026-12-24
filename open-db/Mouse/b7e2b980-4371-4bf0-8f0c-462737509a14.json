@@ -1,0 +1,21 @@
+{
+  "opendb_id": "b7e2b980-4371-4bf0-8f0c-462737509a14",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Venatos Swapper Pro Wired Optical Mouse",
+    "manufacturer": "Venatos"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "Swapper Pro",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

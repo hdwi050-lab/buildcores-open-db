@@ -1,0 +1,26 @@
+{
+  "opendb_id": "2da2e56a-9918-44cf-bb8c-f0841a52ca15",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "ADATA XPG SLINGSHOT Wired Optical Mouse",
+    "manufacturer": "ADATA"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "75261072",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SLINGSHOT-PKCWW",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

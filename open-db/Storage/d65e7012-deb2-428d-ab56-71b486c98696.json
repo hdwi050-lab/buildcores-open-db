@@ -1,0 +1,27 @@
+{
+  "opendb_id": "d65e7012-deb2-428d-ab56-71b486c98696",
+  "capacity": 12000,
+  "storage_type": "HDD",
+  "form_factor": "3.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Toshiba X300 12TB HDD 3.5\" 7200RPM SATA",
+    "manufacturer": "Toshiba",
+    "series": "X300",
+    "variant": "12000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HDWR21CXZSTA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

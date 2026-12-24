@@ -1,0 +1,33 @@
+{
+  "opendb_id": "d2b72aa2-f9ed-4c44-9aeb-a7a897a7e91d",
+  "metadata": {
+    "name": "IKEA ALEX Desk 52x22 7/8 \"",
+    "manufacturer": "IKEA",
+    "variant": "52x22 7/8 \""
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/alex-desk-dark-gray-80588888/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "80588888",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "80588888"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "80588888"
+      }
+    ]
+  }
+}

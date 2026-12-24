@@ -1,0 +1,22 @@
+{
+  "opendb_id": "edfff1ea-3fec-4427-84b8-460f5408f83e",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Inland 7338 Wired Optical Mouse",
+    "manufacturer": "Inland"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "7338",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

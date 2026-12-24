@@ -1,0 +1,22 @@
+{
+  "opendb_id": "584f7ec5-d377-4650-bc88-af48e748690b",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "NZXT Lift Wired Optical Gaming Mouse",
+    "manufacturer": "NZXT"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MS-1WRAX-WM",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

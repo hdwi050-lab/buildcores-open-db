@@ -1,0 +1,24 @@
+{
+  "opendb_id": "7b30f94a-fe1c-4537-91dc-b5f2030c9207",
+  "metadata": {
+    "name": "Asus ROG AREION 10 Gb/s Ethernet PCIe x4",
+    "manufacturer": "Asus"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AREION 10G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "ROG AREION 10G",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

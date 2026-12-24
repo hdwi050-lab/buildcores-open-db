@@ -1,0 +1,27 @@
+{
+  "opendb_id": "f70dfab3-88df-4cbe-934c-8c1c6a3a4ccf",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Samsung AA-SM7PWRP/US Wireless Laser Black / Pink Mouse",
+    "manufacturer": "Samsung"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AA-SM7PWRP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

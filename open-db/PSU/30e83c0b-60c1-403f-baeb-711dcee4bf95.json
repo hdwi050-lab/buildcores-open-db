@@ -1,0 +1,48 @@
+{
+  "opendb_id": "30e83c0b-60c1-403f-baeb-711dcee4bf95",
+  "wattage": 400,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Platinum",
+  "modular": "Full",
+  "color": [],
+  "lighting": [],
+  "length": 160,
+  "fanless": true,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 1,
+    "pcie_12vhpwr": 0,
+    "pcie_6_plus_2_pin": 2,
+    "sata": 6,
+    "molex_4_pin": 5,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "SeaSonic Platinum Fanless ATX 400W Fully Modular 80+ Platinum",
+    "manufacturer": "SeaSonic",
+    "series": "Platinum",
+    "variant": "400W Platinum"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SS-400FL2",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SS-400FL2 Active PFC F3",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SS-400FL2 F3",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "opendb_id": "d6688d3f-3487-4263-b1d9-cf6008ce6fd5",
+  "metadata": {
+    "name": "IKEA LINNMON / OLOV Desk 39 3/8x17 3/4 \"",
+    "manufacturer": "IKEA",
+    "variant": "39 3/8x17 3/4 \""
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/linnmon-olov-desk-white-s39590158/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "s39590158",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "s39590158"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "s39590158"
+      }
+    ]
+  }
+}

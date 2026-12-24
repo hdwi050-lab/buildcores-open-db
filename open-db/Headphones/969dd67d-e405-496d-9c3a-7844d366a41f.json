@@ -1,0 +1,31 @@
+{
+  "opendb_id": "969dd67d-e405-496d-9c3a-7844d366a41f",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "SteelSeries Elite Prism 7.1 Channel Gaming Headset",
+    "manufacturer": "SteelSeries"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-12-01T03:05:00.166Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "51190",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21418201"
+      }
+    ]
+  }
+}

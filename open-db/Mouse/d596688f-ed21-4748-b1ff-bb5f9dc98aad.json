@@ -1,0 +1,21 @@
+{
+  "opendb_id": "d596688f-ed21-4748-b1ff-bb5f9dc98aad",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Key Ovation KOV-N200BCM Wired Optical Mouse",
+    "manufacturer": "Key Ovation"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KOV-N200BCM",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "opendb_id": "5416c260-3129-4325-b8a3-19a1a3d9a94b",
+  "weight": 49,
+  "connectivity": ["Wireless 2.4GHz", "Bluetooth"],
+  "max_dpi": 36000,
+  "metadata": {
+    "name": "ATK Blazing Sky X1 Pro - White",
+    "manufacturer": "ATK"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-12-23T21:59:20.024Z",
+    "identifiers": [],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIC21AKSH7070"
+      }
+    ]
+  }
+}

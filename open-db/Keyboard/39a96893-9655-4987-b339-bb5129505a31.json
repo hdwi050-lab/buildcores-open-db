@@ -1,0 +1,32 @@
+{
+  "opendb_id": "39a96893-9655-4987-b339-bb5129505a31",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Mad Catz Titanfall S.T.R.I.K.E.3 Wired Gaming Keyboard",
+    "manufacturer": "Mad Catz"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "04",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "TTF43112N0A1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

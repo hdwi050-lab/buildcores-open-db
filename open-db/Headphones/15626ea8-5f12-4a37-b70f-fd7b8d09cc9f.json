@@ -1,0 +1,29 @@
+{
+  "opendb_id": "15626ea8-5f12-4a37-b70f-fd7b8d09cc9f",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Philips Fidelio L2 Open-Back Headphones",
+    "manufacturer": "Philips"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "00",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "L2BO",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

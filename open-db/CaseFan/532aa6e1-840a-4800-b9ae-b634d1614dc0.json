@@ -1,0 +1,29 @@
+{
+  "opendb_id": "532aa6e1-840a-4800-b9ae-b634d1614dc0",
+  "size": 92,
+  "color": ["BLACK"],
+  "quantity": 1,
+  "min_airflow": 37.79,
+  "max_airflow": null,
+  "min_noise_level": 24,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "None",
+  "connector": "3-pin",
+  "controller": "None",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Xigmatek eXTREME SILENT 92mm Black 37.79 CFM",
+    "manufacturer": "Xigmatek",
+    "series": "eXTREME",
+    "variant": "92mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "opendb_id": "c82a5d5a-16e2-4cca-9957-d704b9fc895b",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "ARYE FCC-1",
+    "manufacturer": "ARYE",
+    "series": "FCC-1"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

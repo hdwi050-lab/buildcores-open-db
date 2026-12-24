@@ -1,0 +1,22 @@
+{
+  "opendb_id": "626a12e5-72bf-491d-b449-4ce2f74cc0b2",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Cooler Master MasterKeys Pro S White Cherry MX Blue Wired Standard Keyboard",
+    "manufacturer": "Cooler Master"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SGK-4090-KKCL1-US",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "opendb_id": "c873d451-a508-4342-b246-4c7379af877b",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Final Adagio II Closed-Back Earbud",
+    "manufacturer": "Final"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "FI-AD2DCR3",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

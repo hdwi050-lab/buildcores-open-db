@@ -1,0 +1,134 @@
+{
+  "totalParts": 49122,
+  "totalCategories": 32,
+  "categories": [
+    {
+      "name": "RAM",
+      "count": 4893
+    },
+    {
+      "name": "Mouse",
+      "count": 4528
+    },
+    {
+      "name": "Keyboard",
+      "count": 4244
+    },
+    {
+      "name": "Monitor",
+      "count": 3931
+    },
+    {
+      "name": "GPU",
+      "count": 3907
+    },
+    {
+      "name": "PCCase",
+      "count": 3858
+    },
+    {
+      "name": "Motherboard",
+      "count": 3705
+    },
+    {
+      "name": "CaseFan",
+      "count": 3565
+    },
+    {
+      "name": "Storage",
+      "count": 3507
+    },
+    {
+      "name": "PSU",
+      "count": 3336
+    },
+    {
+      "name": "Headphones",
+      "count": 3122
+    },
+    {
+      "name": "CPUCooler",
+      "count": 2469
+    },
+    {
+      "name": "CPU",
+      "count": 791
+    },
+    {
+      "name": "Speaker",
+      "count": 578
+    },
+    {
+      "name": "Accessory",
+      "count": 406
+    },
+    {
+      "name": "Desk",
+      "count": 381
+    },
+    {
+      "name": "Chair",
+      "count": 362
+    },
+    {
+      "name": "Webcam",
+      "count": 298
+    },
+    {
+      "name": "ThermalCompound",
+      "count": 229
+    },
+    {
+      "name": "PrebuiltDesktop",
+      "count": 206
+    },
+    {
+      "name": "NetworkCard",
+      "count": 178
+    },
+    {
+      "name": "Mousepad",
+      "count": 156
+    },
+    {
+      "name": "Microphone",
+      "count": 145
+    },
+    {
+      "name": "Laptop",
+      "count": 118
+    },
+    {
+      "name": "SoundCard",
+      "count": 84
+    },
+    {
+      "name": "Lighting",
+      "count": 45
+    },
+    {
+      "name": "CaptureCard",
+      "count": 32
+    },
+    {
+      "name": "Stand",
+      "count": 23
+    },
+    {
+      "name": "OS",
+      "count": 11
+    },
+    {
+      "name": "GamingConsole",
+      "count": 6
+    },
+    {
+      "name": "VRHeadset",
+      "count": 4
+    },
+    {
+      "name": "WallMountable",
+      "count": 4
+    }
+  ]
+}

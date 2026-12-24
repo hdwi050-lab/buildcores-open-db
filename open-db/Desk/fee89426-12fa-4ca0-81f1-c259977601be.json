@@ -1,0 +1,33 @@
+{
+  "opendb_id": "fee89426-12fa-4ca0-81f1-c259977601be",
+  "metadata": {
+    "name": "IKEA HEMNES Desk 61x25 5/8 \"",
+    "manufacturer": "IKEA",
+    "variant": "61x25 5/8 \""
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.ikea.com/us/en/p/hemnes-desk-white-stain-light-brown-20535044/"
+  },
+  "identifiers": {
+    "revision": "2026-12-17T03:43:48.674Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "20535044",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "ikea",
+        "channel": "ca",
+        "source_product_id": "20535044"
+      },
+      {
+        "source": "ikea",
+        "channel": "us",
+        "source_product_id": "20535044"
+      }
+    ]
+  }
+}

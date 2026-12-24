@@ -1,0 +1,61 @@
+{
+  "opendb_id": "edfea808-e7cf-4c7c-9563-df81b215b4ab",
+  "metadata": {
+    "name": "HP OmniBook X 16-inch OLED Touchscreen Laptop 16-BG0013DX/CL2U7UA#ABA",
+    "manufacturer": "HP",
+    "releaseYear": 2026
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199764127372",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "16-BG0013DX/CL2U7UA#ABA",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "6665780",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "CL2U7UA#ABA",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199764127372",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6668009"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIB6HNKTJ2727"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB6HNKTJ2727"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "20292924022"
+      }
+    ]
+  }
+}

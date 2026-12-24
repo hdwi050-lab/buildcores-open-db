@@ -1,0 +1,19 @@
+{
+  "opendb_id": "d52c008e-1085-4aaa-963a-aebf5d342103",
+  "metadata": {
+    "name": "Intel PWLA8391GTBLK-1PK Gigabit Ethernet PCI",
+    "manufacturer": "Intel"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PWLA8391GTBLK-1PK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

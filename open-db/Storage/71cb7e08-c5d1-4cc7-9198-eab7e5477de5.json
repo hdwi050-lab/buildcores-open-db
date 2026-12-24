@@ -1,0 +1,27 @@
+{
+  "opendb_id": "71cb7e08-c5d1-4cc7-9198-eab7e5477de5",
+  "capacity": 1000,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Crucial M550 1TB SSD 2.5\" SATA",
+    "manufacturer": "Crucial",
+    "series": "M550",
+    "variant": "1000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CT1024M550SSD1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "opendb_id": "8922da16-c21e-4715-b0cc-73f7eab7e845",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Hunterspider V1 7.1 Channel Gaming Headset",
+    "manufacturer": "Hunterspider"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

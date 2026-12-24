@@ -1,0 +1,21 @@
+{
+  "opendb_id": "f42c872c-5994-4e3f-b5e1-77bd808e069b",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Kensington Pro Fit Mid-Size Wireless Optical Mouse",
+    "manufacturer": "Kensington"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "K72423WW DUP",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

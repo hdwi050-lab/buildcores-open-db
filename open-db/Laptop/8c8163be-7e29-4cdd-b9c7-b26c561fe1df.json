@@ -1,0 +1,56 @@
+{
+  "opendb_id": "8c8163be-7e29-4cdd-b9c7-b26c561fe1df",
+  "metadata": {
+    "name": "HP OMEN MAX 16-inch WQXGA 240Hz Gaming Laptop",
+    "manufacturer": "HP OMEN",
+    "releaseYear": 2025
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199251782954",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "16-ak0023dx/BZ4A2UA#ABA",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "16-AK0023DX/BZ4A2UA#ABA",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "6633212",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199251782954",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6633212"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIA8X5KWP2658"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIA8X5KWP2658"
+      }
+    ]
+  }
+}

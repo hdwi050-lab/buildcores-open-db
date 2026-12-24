@@ -1,0 +1,32 @@
+{
+  "opendb_id": "f7bb0534-2f0e-4275-949b-a49d50963536",
+  "capacity": 240,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Kingston Savage 240GB SSD 2.5\" SATA 6.0 Gb/s",
+    "manufacturer": "Kingston",
+    "series": "Savage",
+    "variant": "240GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "240G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "SHSS37A",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

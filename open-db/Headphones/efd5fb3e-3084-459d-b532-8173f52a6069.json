@@ -1,0 +1,25 @@
+{
+  "opendb_id": "efd5fb3e-3084-459d-b532-8173f52a6069",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Func HS-260 Closed Headset",
+    "manufacturer": "Func"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "HS-260",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

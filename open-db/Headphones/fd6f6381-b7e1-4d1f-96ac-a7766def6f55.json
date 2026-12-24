@@ -1,0 +1,25 @@
+{
+  "opendb_id": "fd6f6381-b7e1-4d1f-96ac-a7766def6f55",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Cougar MEGARA Closed Earbud Headset",
+    "manufacturer": "Cougar"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CGR-P13NB-200",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

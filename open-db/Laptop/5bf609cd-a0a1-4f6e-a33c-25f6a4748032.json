@@ -1,0 +1,126 @@
+{
+  "opendb_id": "5bf609cd-a0a1-4f6e-a33c-25f6a4748032",
+  "metadata": {
+    "name": "Alienware x16 R2 Gaming Laptop AW16R2-9517SLV-PUS",
+    "manufacturer": "Alienware",
+    "releaseYear": 2024
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884116461517",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "6576921",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "AW16R2-9517SLV-PUS",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116461517",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0D1KQBXP3"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6576921"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIB6HNKTA6945"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB6HNKTA6945"
+      }
+    ]
+  }
+}

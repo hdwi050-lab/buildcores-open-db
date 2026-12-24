@@ -1,0 +1,21 @@
+{
+  "opendb_id": "8388c35d-8280-4cf6-965a-7ab810d9fa48",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Zowie EC1-eVo White Wired Optical Gaming Mouse",
+    "manufacturer": "Zowie"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "EC1-eVo WHITE",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

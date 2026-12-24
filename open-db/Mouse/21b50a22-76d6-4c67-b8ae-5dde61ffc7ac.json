@@ -1,0 +1,22 @@
+{
+  "opendb_id": "21b50a22-76d6-4c67-b8ae-5dde61ffc7ac",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Genius Gila Optical Wired Gaming Mouse",
+    "manufacturer": "Genius"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "31010162101",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

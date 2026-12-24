@@ -1,0 +1,16 @@
+{
+  "opendb_id": "c41049e2-5643-40e6-a8eb-aaf84edf2e6b",
+  "connectivity": ["Wired"],
+  "lighting": [],
+  "metadata": {
+    "name": "PMM CYBER ZK",
+    "manufacturer": "PMM",
+    "series": "CYBER ZK"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

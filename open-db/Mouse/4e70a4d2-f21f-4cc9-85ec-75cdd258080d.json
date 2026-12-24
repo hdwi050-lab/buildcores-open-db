@@ -1,0 +1,22 @@
+{
+  "opendb_id": "4e70a4d2-f21f-4cc9-85ec-75cdd258080d",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Thermaltake BLACK V2 Wired Laser Gaming Mouse",
+    "manufacturer": "Thermaltake"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MO-BKV-WDLOBK-01",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

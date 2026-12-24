@@ -1,0 +1,31 @@
+{
+  "opendb_id": "380e61bb-cb07-4cd5-a587-87af07eb536d",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Mad Catz R.A.T. 5 Laser Wired Mouse",
+    "manufacturer": "Mad Catz"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "04",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MCB4370500C2",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

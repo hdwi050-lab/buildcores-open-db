@@ -1,0 +1,25 @@
+{
+  "opendb_id": "3e4c2f08-f9df-421d-a58b-255b3c634c37",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Skullcandy Crusher Closed-Back Headphones",
+    "manufacturer": "Skullcandy"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SGSCGY-132",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

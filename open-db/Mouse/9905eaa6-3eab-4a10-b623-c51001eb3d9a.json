@@ -1,0 +1,37 @@
+{
+  "opendb_id": "9905eaa6-3eab-4a10-b623-c51001eb3d9a",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Razer Mamba Laser Wireless Gaming Mouse",
+    "manufacturer": "Razer"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RZ01-01360100",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RZ01-01360100-R3A1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RZ01-01360100-R3G1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RZ01-01360100-R3U1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

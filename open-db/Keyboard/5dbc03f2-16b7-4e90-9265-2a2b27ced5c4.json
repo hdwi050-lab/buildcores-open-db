@@ -1,0 +1,111 @@
+{
+  "opendb_id": "5dbc03f2-16b7-4e90-9265-2a2b27ced5c4",
+  "weight": 975,
+  "switch": "LEOBOG Graywood V3",
+  "switch_type": "Linear",
+  "size": "75%",
+  "layout": "ANSI",
+  "hot_swappable": true,
+  "backlighting": "RGB",
+  "features": ["Knob"],
+  "connectivity": ["Wireless 2.4GHz", "Wired USB-C"],
+  "keycap_material": "PBT",
+  "frame_material": "ABS plastic",
+  "polling_rate": 1000,
+  "battery_capacity": 4000,
+  "metadata": {
+    "name": "AULA F75 75% Wireless Mechanical Keyboard, Hot Swappable Creamy Keyboard, Pre-lubed Star Vector Switches RGB Backlit Gaming Keyboards, 2.4GHz/Type-C/BT5.0(White&Blue&Purple)",
+    "manufacturer": "AULA",
+    "releaseYear": 2023
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.aulagaming.com/products/aula-f75-pro?variant=44458191192157"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "F75",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0D83BWB3N"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0D83BWB3N"
+      }
+    ]
+  }
+}

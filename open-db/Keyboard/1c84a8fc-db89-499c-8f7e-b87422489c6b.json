@@ -1,0 +1,32 @@
+{
+  "opendb_id": "1c84a8fc-db89-499c-8f7e-b87422489c6b",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "SHARKOON Skiller Wired Gaming Keyboard",
+    "manufacturer": "SHARKOON"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4044951033478",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "4044951033478",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "Skiller",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

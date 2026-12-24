@@ -1,0 +1,27 @@
+{
+  "opendb_id": "07aca10f-f393-4a62-92d0-c736c2c72467",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim 96672 Wireless Laser Mouse",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-15T17:06:33.225Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "96672",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21025524"
+      }
+    ]
+  }
+}

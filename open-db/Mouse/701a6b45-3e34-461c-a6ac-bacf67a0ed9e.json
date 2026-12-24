@@ -1,0 +1,21 @@
+{
+  "opendb_id": "701a6b45-3e34-461c-a6ac-bacf67a0ed9e",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Cougar 230M Optical Wired Gaming Mouse",
+    "manufacturer": "Cougar"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MOC230Y",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

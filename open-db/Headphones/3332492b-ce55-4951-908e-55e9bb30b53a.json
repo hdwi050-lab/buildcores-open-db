@@ -1,0 +1,24 @@
+{
+  "opendb_id": "3332492b-ce55-4951-908e-55e9bb30b53a",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Philips SHE2100PP28 Closed-Back Earbuds",
+    "manufacturer": "Philips"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SHE2100PP28",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

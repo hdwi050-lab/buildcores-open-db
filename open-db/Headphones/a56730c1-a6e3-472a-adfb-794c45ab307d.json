@@ -1,0 +1,25 @@
+{
+  "opendb_id": "a56730c1-a6e3-472a-adfb-794c45ab307d",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Bose 715593-0050 In-Ear Closed Headphones",
+    "manufacturer": "Bose"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "715593-0050",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

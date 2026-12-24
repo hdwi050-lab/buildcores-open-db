@@ -1,0 +1,22 @@
+{
+  "opendb_id": "a9b2c29b-7132-413c-975a-fc58f342b3cc",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Microsoft Natural Elite Wired Ergonomic Keyboard",
+    "manufacturer": "Microsoft"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "A13-00002",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

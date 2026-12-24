@@ -1,0 +1,24 @@
+{
+  "opendb_id": "0a311a1f-f8f6-4284-b9c5-91f2c46aeefa",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Panasonic RP-HJE355-W Closed In-Ear Headphones",
+    "manufacturer": "Panasonic"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RP-HJE355-W",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

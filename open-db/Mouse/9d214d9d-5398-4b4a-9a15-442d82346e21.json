@@ -1,0 +1,21 @@
+{
+  "opendb_id": "9d214d9d-5398-4b4a-9a15-442d82346e21",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Verbatim Ergo Wireless Optical Mouse",
+    "manufacturer": "Verbatim"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "97591",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

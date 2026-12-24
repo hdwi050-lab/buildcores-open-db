@@ -1,0 +1,29 @@
+{
+  "opendb_id": "18cdfe14-64a9-4ef2-aeab-495fdce062db",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sony MDRJ10/LTPNK In-Ear Headphones",
+    "manufacturer": "Sony"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "LTPNK",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MDRJ10",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "opendb_id": "521a1d39-b222-4e02-af89-d19b092032ab",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "TAKSTAR TS-451M Closed Headphones",
+    "manufacturer": "TAKSTAR"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TS-451M",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

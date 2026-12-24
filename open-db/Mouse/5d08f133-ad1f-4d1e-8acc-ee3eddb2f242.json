@@ -1,0 +1,22 @@
+{
+  "opendb_id": "5d08f133-ad1f-4d1e-8acc-ee3eddb2f242",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Xtrfy M42 RGB  Optical",
+    "manufacturer": "Xtrfy"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "M42-RGB-PINK",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

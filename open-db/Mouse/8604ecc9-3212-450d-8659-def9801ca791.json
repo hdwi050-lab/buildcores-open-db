@@ -1,0 +1,22 @@
+{
+  "opendb_id": "8604ecc9-3212-450d-8659-def9801ca791",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "TekNmotion Nibiru M2 Wired Optical Mouse",
+    "manufacturer": "TekNmotion"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TM-NIBM2",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "opendb_id": "6c12e1e3-16b7-4192-a8e4-fc2e3ce4cabf",
+  "size": 140,
+  "color": [],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 98,
+  "max_airflow": null,
+  "min_noise_level": 9,
+  "max_noise_level": 18,
+  "pwm": true,
+  "led": "None",
+  "connector": "4-pin PWM",
+  "controller": "None",
+  "static_pressure": 0.9,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Prolimatech Ultra Sleek Vortex 140mm 98 CFM PWM",
+    "manufacturer": "Prolimatech",
+    "series": "Ultra",
+    "variant": "140mm "
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

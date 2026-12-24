@@ -1,0 +1,17 @@
+{
+  "opendb_id": "f5354a5e-ad30-43b4-b32a-26a7aabd7e27",
+  "connectivity": ["Wireless 2.4GHz"],
+  "lighting": [],
+  "metadata": {
+    "name": "Madlions Mad G Max",
+    "manufacturer": "Madlions",
+    "series": "Mad G",
+    "variant": "Max"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

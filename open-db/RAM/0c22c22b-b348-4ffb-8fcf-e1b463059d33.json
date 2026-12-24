@@ -1,0 +1,81 @@
+{
+  "opendb_id": "0c22c22b-b348-4ffb-8fcf-e1b463059d33",
+  "speed": 3000,
+  "ram_type": "DDR4",
+  "profile_support": [],
+  "form_factor": "288-pin DIMM",
+  "modules": {
+    "quantity": 2,
+    "capacity_gb": 8
+  },
+  "capacity": 16,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "cas_latency": 16,
+  "timings": "16-20-20-38",
+  "voltage": null,
+  "ecc": "Non-ECC",
+  "registered": "Unbuffered",
+  "heat_spreader": true,
+  "rgb": true,
+  "metadata": {
+    "name": "Corsair Vengeance RGB Pro Black DDR4-3000 CL16 16GB (2x8GB)",
+    "manufacturer": "Corsair",
+    "series": "Vengeance RGB Pro",
+    "variant": "Default",
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-10-24T00:17:01.567Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CMW16GX4M2D3000C16",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "corsair",
+        "channel": "ca",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "de",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "es",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "fr",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "it",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "pt",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "uk",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      },
+      {
+        "source": "corsair",
+        "channel": "us",
+        "source_product_id": "CMW16GX4M2D3000C16"
+      }
+    ]
+  }
+}

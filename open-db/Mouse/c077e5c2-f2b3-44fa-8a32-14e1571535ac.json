@@ -1,0 +1,21 @@
+{
+  "opendb_id": "c077e5c2-f2b3-44fa-8a32-14e1571535ac",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Adesso iMouse A20 Wireless/Wired Optical Mouse",
+    "manufacturer": "Adesso"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "IMOUSEA20",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

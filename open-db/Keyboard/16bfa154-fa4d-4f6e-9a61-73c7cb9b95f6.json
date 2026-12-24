@@ -1,0 +1,22 @@
+{
+  "opendb_id": "16bfa154-fa4d-4f6e-9a61-73c7cb9b95f6",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Gear Head KB5125W Wireless Standard Keyboard With Optical Mouse",
+    "manufacturer": "Gear Head"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KB5125W",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

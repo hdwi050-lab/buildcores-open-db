@@ -1,0 +1,78 @@
+{
+  "opendb_id": "bda07aa1-68c9-4ba2-85b1-f39675728756",
+  "wattage": 650,
+  "form_factor": "ATX",
+  "efficiency_rating": "80+ Gold",
+  "modular": "Full",
+  "color": [],
+  "lighting": [],
+  "length": 140,
+  "fanless": false,
+  "connectors": {
+    "atx_24_pin": 1,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 1,
+    "pcie_6_plus_2_pin": 2,
+    "sata": 6,
+    "molex_4_pin": 2,
+    "floppy_4_pin": 0
+  },
+  "metadata": {
+    "name": "ADATA XPG Core Reactor II VE 650W 80+ Gold Fully Modular",
+    "manufacturer": "ADATA",
+    "series": "XPG",
+    "variant": "650W Gold"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCAR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCAU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCBR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCEU",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCGB",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCJP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCTW",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCUS",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "COREREACTORIIVE650G-BKCZA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

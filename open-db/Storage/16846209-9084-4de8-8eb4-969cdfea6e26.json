@@ -1,0 +1,27 @@
+{
+  "opendb_id": "16846209-9084-4de8-8eb4-969cdfea6e26",
+  "capacity": 6000,
+  "storage_type": "HDD",
+  "form_factor": "3.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Seagate Archive v2 6TB HDD 3.5\" 5900RPM SATA",
+    "manufacturer": "Seagate",
+    "series": "Archive",
+    "variant": "6000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ST6000AS0002",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

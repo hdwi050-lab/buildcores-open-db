@@ -1,0 +1,30 @@
+{
+  "opendb_id": "eb3f66c1-91d3-40fc-be36-bd5cb0569251",
+  "size": 120,
+  "color": ["BLACK"],
+  "lighting": [],
+  "quantity": 1,
+  "min_airflow": 47,
+  "max_airflow": null,
+  "min_noise_level": 28.7,
+  "max_noise_level": null,
+  "pwm": false,
+  "led": "RGB",
+  "connector": "3-pin + 4-pin 12V RGB",
+  "controller": "Manual",
+  "static_pressure": null,
+  "flow_direction": "Standard",
+  "isOEM": false,
+  "metadata": {
+    "name": "Azza Hurricane 120mm Black RGB",
+    "manufacturer": "Azza",
+    "series": "Hurricane",
+    "variant": "120mm Black"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

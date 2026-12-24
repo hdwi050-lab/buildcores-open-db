@@ -1,0 +1,27 @@
+{
+  "opendb_id": "6c21dabf-b663-4fae-a936-fc43c8edaf4e",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "YEYIAN Akil 3500 RGB Wired Standard Outemu Red Mechanical Keyboard",
+    "manufacturer": "YEYIAN"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "YTM-28209R-EN",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "YTM-28209R-ENG",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

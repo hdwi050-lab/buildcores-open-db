@@ -1,0 +1,27 @@
+{
+  "opendb_id": "df496f95-398d-430a-b7fe-5a76d2ccf3c6",
+  "capacity": 256,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "Apacer AS350 PANTHER 256GB SSD 2.5\" SATA",
+    "manufacturer": "Apacer",
+    "series": "AS350",
+    "variant": "256GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AP256GAS350-1",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

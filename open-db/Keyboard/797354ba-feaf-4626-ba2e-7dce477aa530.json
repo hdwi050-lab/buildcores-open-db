@@ -1,0 +1,22 @@
+{
+  "opendb_id": "797354ba-feaf-4626-ba2e-7dce477aa530",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "Tex Beetle Wired Mini Cherry MX Red Mechanical Keyboard",
+    "manufacturer": "Tex"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TKB-600_red",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

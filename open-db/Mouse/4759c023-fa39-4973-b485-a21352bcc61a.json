@@ -1,0 +1,21 @@
+{
+  "opendb_id": "4759c023-fa39-4973-b485-a21352bcc61a",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Cobra SKU038144 Wired Optical Mouse",
+    "manufacturer": "Cobra"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "SKU038144",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

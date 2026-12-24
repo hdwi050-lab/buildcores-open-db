@@ -1,0 +1,22 @@
+{
+  "opendb_id": "b9151d10-2bd9-4ed1-ac2f-9e2b26f7309e",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Key Ovation KOV-N200SCL Wired Optical Mouse",
+    "manufacturer": "Key Ovation"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "KOV-N200SCL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

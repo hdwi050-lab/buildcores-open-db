@@ -1,0 +1,22 @@
+{
+  "opendb_id": "08f2d1a9-46c9-42ad-99c6-d26b2337f8d0",
+  "layout": "ANSI",
+  "features": [],
+  "connectivity": [],
+  "metadata": {
+    "name": "G.Skill Ripjaws KM570 Mechanical Wired Gaming Keyboard",
+    "manufacturer": "G.Skill"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GK-K0MC4-KM570-S10NA",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "opendb_id": "260f5776-953b-4320-9039-0e2376686445",
+  "capacity": 8000,
+  "storage_type": "SSD",
+  "form_factor": "2.5\"",
+  "interface": "SATA 6.0 Gb/s",
+  "nvme": false,
+  "lighting": [],
+  "metadata": {
+    "name": "VisionTek 901414 8TB SSD 2.5\" SATA",
+    "manufacturer": "VisionTek",
+    "series": "901414",
+    "variant": "8000GB"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-15T17:06:33.225Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "901414",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21217199"
+      }
+    ]
+  }
+}

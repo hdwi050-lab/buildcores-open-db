@@ -1,0 +1,21 @@
+{
+  "opendb_id": "0ebefdf1-9fb0-4b55-9c83-d92673ffa28e",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Fellowes Penguin Medium Wireless Laser Mouse",
+    "manufacturer": "Fellowes"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "9894701",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "opendb_id": "f8732837-8340-4f37-9568-16bcf55ed871",
+  "min_fan_rpm": 2100,
+  "min_noise_level": 36.8,
+  "color": ["BLACK", "RGB"],
+  "lighting": [],
+  "height": 82,
+  "cpu_sockets": [
+    "AM4",
+    "AM5",
+    "LGA 1150",
+    "LGA 1151",
+    "LGA 1155",
+    "LGA 1156",
+    "LGA 1200",
+    "LGA 1700",
+    "LGA 1851"
+  ],
+  "water_cooled": true,
+  "radiator_size": 360,
+  "fanless": false,
+  "fan_size": null,
+  "fan_quantity": 3,
+  "metadata": {
+    "name": "be quiet! Light Loop Liquid Water 360mm Black",
+    "manufacturer": "be quiet!",
+    "series": "Light Loop",
+    "variant": "360mm Black",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2026-03-22T17:41:30.782Z"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.bequiet.com/en/watercooler/5184"
+  },
+  "identifiers": {
+    "revision": "2026-12-02T11:14:11.214Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4260052191132",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "BW022",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "4260052191132",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100077252"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100077252"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100077252"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100077252"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DDR3VT16"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306347774334"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "BEBW022"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "BW022"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "WASE-894"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "CLR3111"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3289702"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21436700"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2222-01K"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-22235781"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3289702"
+      },
+      {
+        "source": "ibuypower",
+        "channel": "us",
+        "source_product_id": "29337"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "206479"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "BW022"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3434115"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "VN02BT15"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16835269020"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16835269020"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "COO-BEQ-03151"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21647267"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21647267"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3298791"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3298791"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3298791"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3298791"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "386561"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202409040027"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "151555"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3289702"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "5U9RBW022"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "11969806866"
+      }
+    ]
+  }
+}

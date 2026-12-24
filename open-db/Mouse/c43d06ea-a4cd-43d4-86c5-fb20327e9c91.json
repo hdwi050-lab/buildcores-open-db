@@ -1,0 +1,21 @@
+{
+  "opendb_id": "c43d06ea-a4cd-43d4-86c5-fb20327e9c91",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Genius NS-6005 Wireless Optical Mouse",
+    "manufacturer": "Genius"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "31030100103",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

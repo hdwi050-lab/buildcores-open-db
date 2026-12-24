@@ -1,0 +1,21 @@
+{
+  "opendb_id": "3aa11ff3-9745-4900-b158-aaabfc0ce226",
+  "connectivity": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Monoprice 9253 Wired Optical Black / Red Mouse",
+    "manufacturer": "Monoprice"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "9253",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

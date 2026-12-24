@@ -1,0 +1,24 @@
+{
+  "opendb_id": "ad401258-bba1-48f9-aef7-14326ffee969",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "metadata": {
+    "name": "Sennheiser MOMENTUM GREEN Closed Headphones",
+    "manufacturer": "Sennheiser"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "MOMENTUM GREEN",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

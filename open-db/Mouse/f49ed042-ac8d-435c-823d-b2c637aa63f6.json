@@ -1,0 +1,22 @@
+{
+  "opendb_id": "f49ed042-ac8d-435c-823d-b2c637aa63f6",
+  "connectivity": [],
+  "lighting": [],
+  "grip_types": [],
+  "metadata": {
+    "name": "Gigabyte AORUS M6 Wired/Wireless Optical Mouse",
+    "manufacturer": "Gigabyte"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "AORUS M6",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}

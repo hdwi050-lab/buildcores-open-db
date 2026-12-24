@@ -1,0 +1,25 @@
+{
+  "opendb_id": "2fd4e341-bb0e-4924-81b8-8e1d4dd46e29",
+  "ear_pad_material": [],
+  "connection_types": [],
+  "features": [],
+  "use_cases": [],
+  "platforms": [],
+  "lighting": [],
+  "metadata": {
+    "name": "Sony CZ-MDREX100IPW In Ear Headphones",
+    "manufacturer": "Sony"
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "CZ-MDREX100IPW",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
+}
